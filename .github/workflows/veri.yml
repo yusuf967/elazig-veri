@@ -22,8 +22,10 @@ name: veri
 on:
   schedule:
     - cron: '*/30 * * * *'   # sik: deprem, piyasa, hava (30 dk; açık API'ler)
-    - cron: '45 5 * * *'     # eczane 08:45 TR (gündüz listesi)
-    - cron: '15 15 * * *'    # eczane 18:15 TR (akşam nöbeti başladıktan sonra)
+    - cron: '45 5 * * *'     # eczane 08:45 TR (hafta içi/Pazar sabah liste değişimi)
+    - cron: '45 6 * * *'     # eczane 09:45 TR (sabah değişimi yedeği; cron kaçarsa)
+    - cron: '15 10 * * 6'    # eczane 13:15 TR Cumartesi (Cumartesi nöbeti 13:00'te başlar)
+    - cron: '15 15 * * *'    # eczane 18:15 TR (hafta içi akşam nöbeti başladıktan sonra)
     - cron: '10 21 * * *'    # eczane 00:10 TR (gün dönümü)
     - cron: '20 */3 * * *'   # orta: elektrik kesintileri (3 saatte bir; TR 03:20, 06:20, ...)
     - cron: '50 */6 * * *'   # seyrek: vefat, iş ilanları, etkinlikler, su kesintileri, yemekhane (6 saatte bir; TR 03:50, 09:50, 15:50, 21:50)
@@ -72,7 +74,7 @@ jobs:
         run: |
           case "${{ github.event.schedule }}" in
             '*/30 * * * *') G=sik ;;
-            '45 5 * * *'|'15 15 * * *'|'10 21 * * *') G=eczane ;;
+            '45 5 * * *'|'45 6 * * *'|'15 10 * * 6'|'15 15 * * *'|'10 21 * * *') G=eczane ;;
             '20 */3 * * *') G=orta ;;
             '50 */6 * * *') G=seyrek ;;
             '30 3 * * *') G=gunluk ;;
