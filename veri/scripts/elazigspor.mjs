@@ -41,6 +41,7 @@ const KULUP_URL = `${TFF}?pageID=28&kulupID=${KULUP_ID}`;
 const oyuncuUrl = (id) => `${TFF}?pageId=30&kisiId=${id}`;
 const macUrl = (id) => `${TFF}?pageID=29&macID=${id}`;
 const YAYIN_URL = 'https://www.tivibu.com.tr/tff-ikinci-lig';
+const MACKOLIK_URL = (tarih) => `https://www.mackolik.com/perform/p0/ajax/components/competition/livescores/json?sports%5B%5D=Soccer&matchDate=${tarih}`;
 const WIKI_API = 'https://en.wikipedia.org/w/api.php';
 const WIKI_KULUP = 'Elazığspor';
 const KURU = process.argv.includes('--kuru');
@@ -134,6 +135,7 @@ export function puanCoz(html) {
       o: degerler.lblOyun, g: degerler.Label4, b: degerler.lblKazanma, m: degerler.lblPuan,
       a: degerler.Label1, y: degerler.Label2, av: degerler.Label5, p: degerler.Label3,
       ...(biz ? { biz: true } : {}),
+      kid: t[1],
     });
   }
   // Ceza puanları ("Ceza Puanı Alan Takımlar" tablosu) — bilgi notu olarak
@@ -147,6 +149,102 @@ export function puanCoz(html) {
     }
   }
   return { sezon, puanDurumu: satirlar, ceza };
+}
+
+// ---------------------------------------------------------------- güncel cetvel
+// TFF puan cetvelini maçtan saatler (bazen bir gün) sonra günceller; skoru ise kulüp sayfasına hemen yazar.
+// Cetvel, lig sayfasındaki resmî sonuçlarla birebir tutuyorsa, henüz işlenmemiş maçlar (Elazığspor'unki TFF
+// kulüp sayfasından, diğerleri mackolik'ten) eklenerek tablo yeniden hesaplanır. Tutmuyorsa resmî tablo kalır.
+
+/** Lig sayfasındaki haftalık fikstür: [{ hafta, macId, evId, ev, depId, dep, evGol, depGol }] (skor yoksa null). */
+export function ligMaclariCoz(html = '') {
+  const out = [];
+  const parcalar = html.split(/(\d{1,2})\.Hafta<\/td>/);
+  for (let i = 1; i < parcalar.length; i += 2) {
+    const hafta = Number(parcalar[i]);
+    const blok = parcalar[i + 1].split(/\d{1,2}\.Hafta<\/td>/)[0];
+    for (const tr of blok.split(/<tr\b/i).slice(1)) {
+      const m = tr.match(/kulupI[dD]=(\d+)"[^>]*>([^<]*)<\/a>[\s\S]*?macI[dD]=(\d+)"[^>]*>([^<]*)<\/a>[\s\S]*?kulupI[dD]=(\d+)"[^>]*>([^<]*)<\/a>/);
+      if (!m) continue;
+      const skor = m[4].match(/(\d+)\s*-\s*(\d+)/);
+      out.push({
+        hafta, macId: m[3], evId: m[1], ev: temizle(m[2]), depId: m[5], dep: temizle(m[6]),
+        evGol: skor ? Number(skor[1]) : null, depGol: skor ? Number(skor[2]) : null,
+      });
+    }
+  }
+  return out;
+}
+
+function istatistik(maclar) {
+  const t = new Map();
+  const al = (id) => t.get(id) || (t.set(id, { o: 0, g: 0, b: 0, m: 0, a: 0, y: 0 }), t.get(id));
+  for (const m of maclar) {
+    if (m.evGol == null || m.depGol == null) continue;
+    const e = al(m.evId), d = al(m.depId);
+    e.o++; d.o++; e.a += m.evGol; e.y += m.depGol; d.a += m.depGol; d.y += m.evGol;
+    if (m.evGol > m.depGol) { e.g++; d.m++; } else if (m.evGol < m.depGol) { e.m++; d.g++; } else { e.b++; d.b++; }
+  }
+  return t;
+}
+
+/**
+ * Resmî tablo + sonradan eklenen (kaynak işaretli) maçlarla yeni tablo. Resmî sonuçlar tabloyla birebir
+ * tutmazsa ya da eklenen maç yoksa null (resmî tablo kalır). Ceza puanı her takım için TFF satırından
+ * çıkarılır: ceza = 3g + b − p.
+ */
+export function guncelCetvel(tablo, grupMaclari) {
+  const eklenen = grupMaclari.filter((m) => m.kaynak && m.evGol != null);
+  if (!eklenen.length) return null;
+  const resmi = istatistik(grupMaclari.filter((m) => !m.kaynak));
+  const sifir = { o: 0, g: 0, b: 0, m: 0, a: 0, y: 0 };
+  for (const r of tablo) {
+    const h = resmi.get(r.kid) || sifir;
+    if (['o', 'g', 'b', 'm', 'a', 'y'].some((k) => h[k] !== r[k])) return null;
+  }
+  const yeni = istatistik(grupMaclari);
+  const veri = tablo
+    .map((r) => {
+      const h = yeni.get(r.kid) || sifir;
+      const ceza = 3 * r.g + r.b - r.p;
+      return { ...r, ...h, av: h.a - h.y, p: 3 * h.g + h.b - ceza };
+    })
+    .sort((x, y) => y.p - x.p || y.av - x.av || y.a - x.a || x.sira - y.sira)
+    .map((r, i) => ({ ...r, sira: i + 1 }));
+  return { veri, eklenen: eklenen.length };
+}
+
+const ESLEME_ATILAN = new Set(['spor', 'sk', 'fk', 'as', 'a', 's', 'kulubu', 'futbol', 'belediye', 'belediyesi', 'bld', 'bel', 'yatirimlari', 've']);
+function adParcalari(ad = '') {
+  return ad.toLocaleLowerCase('tr').replace(/ç/g, 'c').replace(/ğ/g, 'g').replace(/ı/g, 'i').replace(/ö/g, 'o').replace(/ş/g, 's').replace(/ü/g, 'u')
+    .replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter((p) => p && !ESLEME_ATILAN.has(p))
+    .map((p) => (p.length > 6 && p.endsWith('spor') ? p.slice(0, -4) : p));
+}
+/** İki takım adı aynı kulüp mü (TFF ve mackolik adları farklı yazılır: "68 Aksaray Belediye Spor" / "68 Aksaray Bld"). */
+export function adEsle(a, b) {
+  const x = new Set(adParcalari(a));
+  return adParcalari(b).some((p) => p.length >= 3 && x.has(p)) || adParcalari(b).filter((p) => x.has(p)).length >= 2;
+}
+
+/** mackolik canlı skor JSON'undan bitmiş 2. Lig (grubumuz) maçları: [{ ev, dep, evGol, depGol }]. */
+export function mackolikSonuclari(json, grup) {
+  const out = [];
+  const lig = Object.values(json?.data?.competitions || {}).find((c) => c?.code === 'TN2L');
+  if (!lig) return out;
+  const stage = Object.values(lig.stage || {}).find((st) => grup && new RegExp(grup, 'i').test(st?.name || ''));
+  const yigin = [json];
+  const gorulen = new Set();
+  while (yigin.length) {
+    const o = yigin.pop();
+    if (!o || typeof o !== 'object' || gorulen.has(o)) continue;
+    gorulen.add(o);
+    if (!Array.isArray(o) && o.homeTeam?.name && o.awayTeam?.name && o.competitionId === lig.id && o.state === 'post' && (!stage || o.stageId === stage.id)) {
+      const e = Number(o.score?.home), d = Number(o.score?.away);
+      if (Number.isInteger(e) && Number.isInteger(d)) out.push({ ev: o.homeTeam.name, dep: o.awayTeam.name, evGol: e, depGol: d });
+    }
+    for (const v of Object.values(o)) yigin.push(v);
+  }
+  return out;
 }
 
 export const puanSatiriGecerli = (s) =>
@@ -532,6 +630,8 @@ export function macSonuBekleniyor(onceki, simdi = Date.now(), { sadeceMacGunu = 
   // Maç günü kipinde (10 dk'da bir) yalnız maçtan sonraki ilk 8 saat; sonrası saatlik macsonu kipine kalır.
   const cetvelSiniri = sadeceMacGunu ? 8 * 3600_000 : 30 * 3600_000;
   if (biz && ligOynanan.length > biz.o && sonOynanan && simdi - sonOynanan <= cetvelSiniri) return true;
+  // Tablo TFF'nin işlemediği maçlarla hesaplandıysa resmî tablo gelene kadar bakılmaya devam edilir.
+  if (onceki?.bolumler?.puanDurumu?.hesaplandi && sonOynanan && simdi - sonOynanan <= cetvelSiniri) return true;
   // Skoru gelmiş ama gol listesi eksik maç (TFF olayları geç yazar).
   for (const m of onceki?.fikstur || []) {
     if (!m.skor || !m.tarih) continue;
@@ -568,10 +668,12 @@ export async function main() {
   let ilkIstek = true;
   const sira = async () => { if (!ilkIstek) await bekle(ARA_MS); ilkIstek = false; };
 
+  let ligHtml = '';
   // --- A1: puan durumu (TFF lig sayfası)
   try {
     await sira();
     const { text } = await tffGetir(LIG_URL);
+    ligHtml = text;
     const { sezon, puanDurumu, ceza } = puanCoz(text);
     if (sezon) lig.sezon = sezon;
     const gecerli = puanDurumu.filter(puanSatiriGecerli);
@@ -640,6 +742,51 @@ export async function main() {
       if (kadro.length < 15) throw new Error(`kadro ${kadro.length} oyuncu`);
       sonuc.kadro = { veri: kadro, plan: 'A' };
     } catch (e) { hatalar.push(`kadro A: ${e.message}`); }
+  }
+
+  // --- A1b: güncel cetvel (TFF tabloyu geç günceller; işlenmemiş maçlar eklenir)
+  if (sonuc.puanDurumu && ligHtml) {
+    try {
+      const kids = new Set(sonuc.puanDurumu.veri.map((r) => r.kid));
+      const grup = ligMaclariCoz(ligHtml).filter((m) => kids.has(m.evId) && kids.has(m.depId));
+      const fk = (sonuc.fikstur?.veri || []).filter((m) => m.macId && m.skor && Number.isFinite(m.evGol));
+      const bizSonHafta = Math.max(0, ...fk.filter((m) => /2\. Lig/i.test(m.turnuva || '')).map((m) => m.hafta || 0));
+      const W = Math.max(bizSonHafta, ...grup.filter((m) => m.evGol != null).map((m) => m.hafta));
+      const bekleyen = grup.filter((m) => m.evGol == null && m.hafta <= W);
+      const fkMap = new Map(fk.map((m) => [m.macId, m]));
+      for (const m of bekleyen) {
+        const f = fkMap.get(m.macId);
+        if (f) Object.assign(m, { evGol: f.evGol, depGol: f.depGol, kaynak: 'tff-kulup' });
+      }
+      const kalan = bekleyen.filter((m) => m.evGol == null);
+      let tamam = true; // diğer maçlar okunamadıysa yalnız bizim maçı eklemek sıralamayı bozar
+      if (kalan.length) {
+        tamam = false;
+        const ad = new Map(sonuc.puanDurumu.veri.map((r) => [r.kid, r.takim]));
+        const sonuclar = [];
+        for (let g = 0; g < 3 && kalan.some((m) => m.evGol == null); g++) {
+          const gun = new Date(Date.now() + 3 * 3600_000 - g * 86400_000).toISOString().slice(0, 10);
+          try {
+            await sira();
+            const { text } = await getir(MACKOLIK_URL(gun), { basliklar: { Accept: 'application/json' }, deneme: 1 });
+            sonuclar.push(...mackolikSonuclari(JSON.parse(text), lig.grup));
+            tamam = true;
+          } catch (e) { hatalar.push(`mackolik ${gun}: ${e.message}`); }
+          for (const m of kalan) {
+            if (m.evGol != null) continue;
+            const x = sonuclar.find((r) => adEsle(ad.get(m.evId), r.ev) && adEsle(ad.get(m.depId), r.dep));
+            if (x) Object.assign(m, { evGol: x.evGol, depGol: x.depGol, kaynak: 'mackolik' });
+          }
+        }
+      }
+      const h = tamam ? guncelCetvel(sonuc.puanDurumu.veri, grup) : null;
+      if (!tamam) hatalar.push('güncel cetvel: diğer maçların skoru okunamadı, resmî tablo kullanıldı');
+      if (h) {
+        sonuc.puanDurumu.veri = h.veri;
+        sonuc.puanDurumu.ek = { ...sonuc.puanDurumu.ek, hesaplandi: true, eklenen: h.eklenen };
+        console.log(`  ~ puan cetveli: TFF henüz işlemediği ${h.eklenen} maç eklenerek hesaplandı`);
+      }
+    } catch (e) { hatalar.push(`güncel cetvel: ${e.message}`); }
   }
 
   // --- A3: maç ayrıntıları (oynanmış maçlar önbellekte kalır; sıradaki maç her gün yeniden okunur: saat/stat)
@@ -787,6 +934,7 @@ export async function main() {
   const bolumler = {};
   const veri = {};
   let tazeSayisi = 0;
+  if (sonuc.puanDurumu) sonuc.puanDurumu.veri = sonuc.puanDurumu.veri.map(({ kid: _kid, ...r }) => r);
   for (const ad of ['puanDurumu', 'fikstur', 'kadro']) {
     const s = sonuc[ad];
     if (s) {

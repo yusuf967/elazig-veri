@@ -17,7 +17,7 @@ test('puan cetveli: 18 takım, Elazığspor 2. ve işaretli', () => {
   assert.equal(puanDurumu.length, 18);
   assert.ok(puanDurumu.every(puanSatiriGecerli));
   const biz = puanDurumu.find((s) => s.biz);
-  assert.deepEqual(biz, { sira: 2, takim: 'Elazığspor', o: 12, g: 8, b: 3, m: 1, a: 29, y: 8, av: 21, p: 27, biz: true });
+  assert.deepEqual(biz, { sira: 2, takim: 'Elazığspor', o: 12, g: 8, b: 3, m: 1, a: 29, y: 8, av: 21, p: 27, biz: true, kid: '37' });
   assert.equal(puanDurumu[0].takim, 'Muş Spor');
   assert.equal(puanDurumu.filter((s) => s.biz).length, 1);
   assert.ok(puanDurumu.find((s) => s.sira === 18).p < 0); // ceza puanlı takım eksi puanda
@@ -219,4 +219,38 @@ test('canli-skor: mackolik maç nesnesi çözülür, panel girişi ezilmez', asy
   assert.equal(elleYonetiliyor({ ...d }, '318507', simdi), false);
   assert.ok(penceredekiMac([mac], simdi));
   assert.equal(penceredekiMac([mac], Date.parse('2026-11-29T18:00:00+03:00')), null);
+});
+
+test('güncel cetvel: resmî tablo tutuyorsa işlenmemiş maç eklenir, ceza korunur; tutmuyorsa null', async () => {
+  const { guncelCetvel, adEsle } = await import('../scripts/elazigspor.mjs');
+  const tablo = [
+    { sira: 1, takim: 'A', kid: '1', o: 1, g: 1, b: 0, m: 0, a: 2, y: 0, av: 2, p: 3 },
+    { sira: 2, takim: 'B', kid: '2', o: 1, g: 0, b: 0, m: 1, a: 0, y: 2, av: -2, p: -3 }, // 3 ceza puanı
+    { sira: 3, takim: 'C', kid: '3', o: 0, g: 0, b: 0, m: 0, a: 0, y: 0, av: 0, p: 0 },
+  ];
+  const maclar = [
+    { hafta: 1, evId: '1', depId: '2', evGol: 2, depGol: 0 },
+    { hafta: 2, evId: '3', depId: '2', evGol: null, depGol: null },
+  ];
+  assert.equal(guncelCetvel(tablo, maclar), null); // eklenen yok
+  const ekli = [maclar[0], { ...maclar[1], evGol: 0, depGol: 3, kaynak: 'mackolik' }];
+  const r = guncelCetvel(tablo, ekli);
+  assert.equal(r.eklenen, 1);
+  const b = r.veri.find((x) => x.kid === '2');
+  assert.deepEqual([b.o, b.g, b.p], [2, 1, 0]); // 3 − 3 ceza
+  // Resmî sonuçlar tabloyla tutmuyorsa (ör. hükmen maç) hesap yapılmaz
+  assert.equal(guncelCetvel([{ ...tablo[0], o: 2 }, tablo[1], tablo[2]], ekli), null);
+  assert.ok(adEsle('68 Aksaray Belediye Spor', '68 Aksaray Bld'));
+  assert.ok(adEsle('Güzide Gebze Spor', 'Gebzespor'));
+  assert.ok(!adEsle('Adana Demirspor', 'Ankaraspor'));
+});
+
+test('ligMaclariCoz: haftalık fikstür satırları', async () => {
+  const { ligMaclariCoz } = await import('../scripts/elazigspor.mjs');
+  const html = '<td class="x">3.Hafta</td><tr><td><a href="/Default.aspx?pageID=28&kulupId=37">SEZA ÇİMENTO ELAZIĞSPOR</a></td><td><a href="/Default.aspx?pageID=29&macId=99">5 - 0</a></td><td><a href="/Default.aspx?pageID=28&kulupId=5">ALİAĞA</a></td></tr>'
+    + '<tr><td><a href="/Default.aspx?pageID=28&kulupId=6">X</a></td><td><a href="/Default.aspx?pageID=29&macId=100"> - </a></td><td><a href="/Default.aspx?pageID=28&kulupId=7">Y</a></td></tr>';
+  const l = ligMaclariCoz(html);
+  assert.equal(l.length, 2);
+  assert.deepEqual([l[0].hafta, l[0].macId, l[0].evId, l[0].evGol, l[0].depGol], [3, '99', '37', 5, 0]);
+  assert.equal(l[1].evGol, null);
 });
