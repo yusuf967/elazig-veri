@@ -33,6 +33,7 @@ export const GRUPLAR = {
   orta: ['elektrik-kesintileri'], // 3 saatte bir
   seyrek: ['vefat', 'is-ilanlari', 'etkinlikler', 'su-kesintileri', 'yemekhane'], // 6 saatte bir
   gunluk: ['elazigspor'],
+  macgunu: ['elazigspor'], // TR 12-23 her 10 dk; yalnız maçtan sonraki 8 saatte, skor/olay/cetvel beklenirken istek atar
   macsonu: ['elazigspor'], // her gün TR 15-23 saat başı; yalnız biten maçın skoru bekleniyorsa istek atar // günde 1 (TR 06:30)
 };
 

@@ -352,6 +352,19 @@ export function olaylarCoz(html) {
 }
 
 /** Olaylar geçerli mi: iki tarafın da ilk 11'i okunmuş olmalı. */
+/**
+ * Önbellekteki maç kaydı eksik mi: TFF maç sayfası maç bitince önce kadroları, golleri ve kartları
+ * dakikalar/saatler sonra yazıyor. Maç hemen sonra okunursa gol listesi boş kalıyordu ve kayıt bir daha
+ * okunmuyordu (29.11: 5-1 biten maçta 0 gol). Gol sayısı skoru tutmuyorsa son 10 gündeki maç yeniden okunur.
+ */
+export function olaylarEksik(kayit, mac, simdi = Date.now()) {
+  const toplam = (Number.isFinite(mac?.evGol) ? mac.evGol : 0) + (Number.isFinite(mac?.depGol) ? mac.depGol : 0);
+  const goller = kayit?.olaylar?.goller?.length ?? 0;
+  if (goller >= toplam) return false;
+  const t = mac?.tarih ? Date.parse(`${mac.tarih}T12:00:00+03:00`) : NaN;
+  return !Number.isFinite(t) || simdi - t <= 10 * 86400e3;
+}
+
 export const olaylarGecerli = (o) => !!o && o.kadrolar?.ev?.ilk11?.length >= 7 && o.kadrolar?.dep?.ilk11?.length >= 7;
 
 /**
@@ -511,18 +524,28 @@ const gunFarki = (iso) => (iso ? (Date.now() - new Date(iso).getTime()) / 86400e
  * Maç sonu kontrolü (ELAZIGSPOR_KIP=macsonu): başlama saati 1,5–8 saat önce olan ve skoru bizde henüz
  * olmayan bir maç yoksa hiç istek atmadan çıkılır. Böylece maç günü skor akşamı beklemeden gelir.
  */
-export function macSonuBekleniyor(onceki, simdi = Date.now()) {
+export function macSonuBekleniyor(onceki, simdi = Date.now(), { sadeceMacGunu = false } = {}) {
   // Skor geldi ama puan cetveli henüz o maçı içermiyorsa (TFF cetveli sonradan günceller) de beklemeye devam.
   const biz = (onceki?.puanDurumu || []).find((r) => r.biz);
   const ligOynanan = (onceki?.fikstur || []).filter((m) => m.skor && /2\. Lig/i.test(m.turnuva || ''));
   const sonOynanan = ligOynanan.map((m) => Date.parse(`${m.tarih}T${m.saat || '12:00'}:00+03:00`)).filter(Number.isFinite).sort((a, b) => b - a)[0];
-  if (biz && ligOynanan.length > biz.o && sonOynanan && simdi - sonOynanan <= 30 * 3600_000) return true;
+  // Maç günü kipinde (10 dk'da bir) yalnız maçtan sonraki ilk 8 saat; sonrası saatlik macsonu kipine kalır.
+  const cetvelSiniri = sadeceMacGunu ? 8 * 3600_000 : 30 * 3600_000;
+  if (biz && ligOynanan.length > biz.o && sonOynanan && simdi - sonOynanan <= cetvelSiniri) return true;
+  // Skoru gelmiş ama gol listesi eksik maç (TFF olayları geç yazar).
+  for (const m of onceki?.fikstur || []) {
+    if (!m.skor || !m.tarih) continue;
+    const bas = Date.parse(`${m.tarih}T${m.saat || '12:00'}:00+03:00`);
+    const goller = m.olaylar?.goller?.length ?? 0;
+    if (Number.isFinite(bas) && simdi - bas <= cetvelSiniri && goller < (m.evGol ?? 0) + (m.depGol ?? 0)) return true;
+  }
   for (const m of onceki?.fikstur || []) {
     if (m.skor || !m.tarih) continue;
     const bas = Date.parse(`${m.tarih}T${m.saat || '12:00'}:00+03:00`);
     if (!Number.isFinite(bas)) continue;
     const fark = simdi - bas;
-    if (fark >= 90 * 60_000 && fark <= 8 * 3600_000) return true;
+    // Maç günü kipinde 95. dakikadan itibaren (maç sonu düdüğü + TFF'nin skoru girmesi) 10 dk'da bir bakılır.
+    if (fark >= (sadeceMacGunu ? 95 : 90) * 60_000 && fark <= 8 * 3600_000) return true;
   }
   return false;
 }
@@ -530,7 +553,8 @@ export function macSonuBekleniyor(onceki, simdi = Date.now()) {
 export async function main() {
   const simdi = new Date().toISOString();
   const onceki = await oncekiniOku(AD);
-  if (process.env.ELAZIGSPOR_KIP === 'macsonu' && !macSonuBekleniyor(onceki)) {
+  const kip = process.env.ELAZIGSPOR_KIP;
+  if ((kip === 'macsonu' || kip === 'macgunu') && !macSonuBekleniyor(onceki, Date.now(), { sadeceMacGunu: kip === 'macgunu' })) {
     console.log(`· ${AD}: bekleyen maç sonucu yok, atlandı`);
     return onceki;
   }
@@ -626,7 +650,7 @@ export async function main() {
     for (const m of fikstur) {
       // Olaysız (eski biçimli) kayıt bir kez yeniden okunur: geri doldurma.
       const kayit = m.macId && onbellek.maclar[m.macId];
-      if (!m.macId || !m.skor || (kayit && kayit.olaylar) || yeni >= EN_FAZLA_MAC) continue;
+      if (!m.macId || !m.skor || (kayit && kayit.olaylar && !olaylarEksik(kayit, m)) || yeni >= EN_FAZLA_MAC) continue;
       try {
         await sira();
         const { text } = await tffGetir(macUrl(m.macId));

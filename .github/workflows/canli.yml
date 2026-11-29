@@ -1,0 +1,46 @@
+# Elazığspor canlı skor (mackolik) -> Supabase 'canli_mac' bayrağı. Bildirim GÖNDERMEZ.
+#
+# TR 12:00-23:55 arası 5 dk'da bir uyanır (genel depo: Actions dakikası ücretsiz). Betik önce
+# elazigspor.json'dan bugünkü maça bakar; maç penceresinde (başlama -10 dk … +150 dk) değilse
+# hiçbir dış isteğe çıkmadan ~10 sn'de biter. Yönetici panelinden elle giriş varsa ona dokunmaz.
+#
+# Gerekli gizli ayarlar (Settings > Secrets and variables > Actions):
+#   SUPABASE_URL          (veri.yml ile ortak, zaten var)
+#   SUPABASE_SERVICE_KEY  Supabase > Project Settings > API > service_role / secret key
+name: canli
+
+on:
+  schedule:
+    - cron: '*/5 9-20 * * *'
+  workflow_dispatch:
+    inputs:
+      tarih:
+        description: 'Deneme için tarih (YYYY-AA-GG); boşsa pencere denetimi'
+        required: false
+        default: ''
+
+concurrency:
+  group: canli-skor
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  cek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: veri/scripts
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Canlı skor
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+        run: |
+          if [ -n "${{ inputs.tarih }}" ]; then node veri/scripts/canli-skor.mjs --zorla "${{ inputs.tarih }}"; else node veri/scripts/canli-skor.mjs; fi

@@ -30,17 +30,28 @@ on:
     - cron: '20 */3 * * *'   # orta: elektrik kesintileri (3 saatte bir; TR 03:20, 06:20, ...)
     - cron: '50 */6 * * *'   # seyrek: vefat, iş ilanları, etkinlikler, su kesintileri, yemekhane (6 saatte bir; TR 03:50, 09:50, 15:50, 21:50)
     - cron: '30 3 * * *'     # gunluk: elazigspor (günde 1; TR 06:30)
+    - cron: '5-55/10 9-20 * * *'  # macgunu: TR 12:05-23:55 her 10 dk (maç bitmemişse/bekleyen yoksa istek yok)
     - cron: '40 12-20 * * *'  # macsonu: TR 15:40-23:40 saat başı (biten maç yoksa istek yok)
     - cron: '15 19 * * 0,6'  # gunluk ek: hafta sonu akşamı maç sonucu (TR 22:15, Cmt-Paz)
   push:
     branches: [main]
     paths: ['veri/**', 'site/**', '.github/workflows/veri.yml']
+  # ELLE ÇALIŞTIRMA: GitHub > elazig-veri > Actions > veri > "Run workflow" > grubu seç.
+  # Telefondan da olur (GitHub uygulaması > depo > Actions). Komut satırından: gh workflow run veri -f grup=elazigspor
   workflow_dispatch:
     inputs:
       grup:
-        description: 'sik | eczane | orta | seyrek | gunluk | hepsi'
+        description: 'Ne çekilsin? (elazigspor = puan, fikstür, skor, maç özeti, kadro; bekleme kuralı yok)'
+        type: choice
         required: false
-        default: 'hepsi'
+        default: 'elazigspor'
+        options:
+          - elazigspor
+          - hepsi
+          - sik
+          - eczane
+          - orta
+          - seyrek
 
 permissions:
   contents: write
@@ -78,9 +89,10 @@ jobs:
             '20 */3 * * *') G=orta ;;
             '50 */6 * * *') G=seyrek ;;
             '30 3 * * *') G=gunluk ;;
+            '5-55/10 9-20 * * *') G=macgunu ;;
             '40 12-20 * * *') G=macsonu ;;
             '15 19 * * 0,6') G=gunluk ;;
-            *) G="${{ github.event.inputs.grup || 'hepsi' }}" ;;
+            *) G="${{ github.event.inputs.grup || 'hepsi' }}"; if [ "$G" = "elazigspor" ]; then G=gunluk; fi ;;
           esac
           echo "ad=$G" >> "$GITHUB_OUTPUT"
           echo "Grup: $G"
@@ -90,7 +102,7 @@ jobs:
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
-          ELAZIGSPOR_KIP: ${{ steps.grup.outputs.ad == 'macsonu' && 'macsonu' || '' }}
+          ELAZIGSPOR_KIP: ${{ (steps.grup.outputs.ad == 'macsonu' || steps.grup.outputs.ad == 'macgunu') && steps.grup.outputs.ad || '' }}
         run: |
           if [ "${{ steps.grup.outputs.ad }}" = "hepsi" ]; then node run-all.mjs; else node run-all.mjs --grup "${{ steps.grup.outputs.ad }}"; fi
 

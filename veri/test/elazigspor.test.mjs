@@ -176,3 +176,47 @@ test('yardımcılar', () => {
   assert.ok(alanlar.some(([k, v]) => k === 'ctl00$MPane$m_28_196_ctnr$m_28_196$cmbTakimlar_value' && v === 'P'));
   assert.ok(alanlar.some(([k]) => k === '__VIEWSTATE'));
 });
+
+test('olaylarEksik: gol sayısı skoru tutmuyorsa yakın tarihli maç yeniden okunur', async () => {
+  const { olaylarEksik } = await import('../scripts/elazigspor.mjs');
+  const simdi = Date.parse('2026-11-29T16:00:00+03:00');
+  const mac = { tarih: '2026-11-29', evGol: 5, depGol: 1 };
+  assert.equal(olaylarEksik({ olaylar: { goller: [] } }, mac, simdi), true);
+  assert.equal(olaylarEksik({ olaylar: { goller: Array(6).fill({}) } }, mac, simdi), false);
+  // 10 günden eski maç bir daha zorlanmaz
+  assert.equal(olaylarEksik({ olaylar: { goller: [] } }, { ...mac, tarih: '2026-11-01' }, simdi), false);
+});
+
+test('macSonuBekleniyor: maç günü kipinde gol listesi eksik maç beklenir', async () => {
+  const { macSonuBekleniyor } = await import('../scripts/elazigspor.mjs');
+  const simdi = Date.parse('2026-11-29T16:00:00+03:00');
+  const onceki = { puanDurumu: [{ biz: true, o: 14 }], fikstur: [{ tarih: '2026-11-29', saat: '13:00', skor: '5-1', evGol: 5, depGol: 1, turnuva: '2. Lig Beyaz', olaylar: { goller: [] } }] };
+  assert.equal(macSonuBekleniyor(onceki, simdi, { sadeceMacGunu: true }), true);
+  onceki.fikstur[0].olaylar.goller = Array(6).fill({});
+  assert.equal(macSonuBekleniyor(onceki, simdi, { sadeceMacGunu: true }), false);
+  // Maç başladıktan 60 dk sonra (bitmemiş) maç günü kipinde istek yok
+  const devam = { puanDurumu: [], fikstur: [{ tarih: '2026-11-29', saat: '15:00', turnuva: '2. Lig Beyaz' }] };
+  assert.equal(macSonuBekleniyor(devam, simdi, { sadeceMacGunu: true }), false);
+});
+
+test('canli-skor: mackolik maç nesnesi çözülür, panel girişi ezilmez', async () => {
+  const { bizMi, macCoz, durumUret, elleYonetiliyor, penceredekiMac } = await import('../scripts/canli-skor.mjs');
+  assert.equal(bizMi('Elazığspor'), true);
+  assert.equal(bizMi('Elazığ 2023'), false);
+  const o = { homeTeam: { name: 'Elazığspor' }, awayTeam: { name: '68 Aksaray Bld' }, score: { home: '2', away: '1' }, state: 'live', substate: 'secondHalf', statusBoxContent: "67'", periodId: 2, mstUtc: 1795946400000 };
+  const c = macCoz(o);
+  assert.deepEqual([c.evGol, c.depGol, c.evre, c.dk.dk], [2, 1, 'ikinci', 67]);
+  assert.equal(macCoz({ ...o, state: 'post', substate: 'fullTime', statusBoxContent: 'MS' }).evre, 'bitti');
+  assert.equal(macCoz({ ...o, substate: 'halfTime', statusBoxContent: 'İY', periodId: 10 }).evre, 'devre');
+  assert.equal(macCoz({ ...o, state: 'pre', substate: 'preMatch', statusBoxContent: '16:00' }).evre, 'once');
+  const mac = { macId: '318507', evSahibi: 'Elazığspor', deplasman: '68 Aksaray Belediye Spor', tarih: '2026-11-29', saat: '13:00' };
+  const simdi = Date.parse('2026-11-29T14:20:00+03:00');
+  const d = durumUret({ mac, ko: Date.parse('2026-11-29T13:00:00+03:00') }, c, simdi);
+  assert.equal(d.bizEv, true);
+  assert.equal(d.dep, '68 Aksaray Belediye Spor');
+  assert.equal(Date.parse(d.ikinciBaslama), simdi - 21 * 60_000);
+  assert.equal(elleYonetiliyor({ macId: '318507', durum: 'basladi', guncelleme: new Date(simdi).toISOString() }, '318507', simdi), true);
+  assert.equal(elleYonetiliyor({ ...d }, '318507', simdi), false);
+  assert.ok(penceredekiMac([mac], simdi));
+  assert.equal(penceredekiMac([mac], Date.parse('2026-11-29T18:00:00+03:00')), null);
+});
