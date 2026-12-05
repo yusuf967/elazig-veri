@@ -1,0 +1,84 @@
+{
+ "guncelleme": "2026-12-05T22:18:44.978Z",
+ "durum": "guncel",
+ "plan": "A",
+ "kaynak": "Elazığ Eczacı Odası",
+ "kaynakUrl": "https://www.elazigeczaciodasi.org.tr/nobetci-eczaneler/elazig",
+ "sonBasari": "2026-12-05T22:18:44.978Z",
+ "not": "Hafta içi 18:00 - ertesi gün 08:30; Cumartesi 13:00 - Pazar 08:30; Pazar 08:30 - Pazartesi 08:30 (oda sayfasındaki açıklama). Listede olmayan ilçeler için oda sayfasına bakın.",
+ "nobetGunu": "2026-12-06",
+ "ogeler": [
+  {
+   "ilce": "MERKEZ",
+   "ad": "SEPTIOGLU ECZANESİ",
+   "adres": "RÜSTEMPAŞA SAĞLIK OCAĞI BİTİŞİĞİ (DOĞU GARAJI YOLU ÜZERİ) RÜSTEMPASA MAH. KAZIM KARABEKIR CAD. NO:46",
+   "telefon": "04242331261",
+   "lat": 38.668607,
+   "lon": 39.234431
+  },
+  {
+   "ilce": "MERKEZ",
+   "ad": "LİMON ECZANESİ",
+   "adres": "İZZETPAŞA MAH.ŞEHİT İLHANLAR CAD. NO:47/A (Eski Toplum Polisi ve Sıla Mis Pastanesi 50 mt Üstü;Pembe Köşk 100 mt Altı)",
+   "telefon": "04242335515",
+   "lat": 38.67945,
+   "lon": 39.220609
+  },
+  {
+   "ilce": "MERKEZ",
+   "ad": "YILDIZ ECZANESİ",
+   "adres": "FIRAT ÜNÜVERSİTESİ HASTANESİNİN KARŞISI TRAFİK IŞIKLARININ YANI Üniversite Mah.Yunus Emre Bulvarı No:2/A",
+   "telefon": "04242366140",
+   "lat": 38.679521,
+   "lon": 39.207308
+  },
+  {
+   "ilce": "MERKEZ",
+   "ad": "VEFA ECZANESİ",
+   "adres": "Nurullah Caminin bir üst sokağı Abdullahpaşa Karakolu karşısı ABDULLAHPAŞA MAH.252,SOK. NO:39/A",
+   "telefon": "04245036364",
+   "lat": 38.659128,
+   "lon": 39.154391
+  },
+  {
+   "ilce": "BASKİL",
+   "ad": "BASKİL ŞAFAK ECZANESİ",
+   "adres": "Canbeyler Mah.Hastane Cad.no:56/2",
+   "telefon": "04245112513",
+   "lat": 38.571645,
+   "lon": 38.823397
+  },
+  {
+   "ilce": "KARAKOÇAN",
+   "ad": "BULUTOGLU ECZANESİ",
+   "adres": "karakoçan elazığ TEPE MAH. HAN ÇESMESI SOK. NO:11",
+   "telefon": "04247113836",
+   "lat": 38.955773,
+   "lon": 40.03583
+  },
+  {
+   "ilce": "KEBAN",
+   "ad": "TAŞKIN ECZANESİ",
+   "adres": "DEĞİRMENBAŞI MAH.GENERAL POLAT HAŞİMOV CAD. NO:10",
+   "telefon": "04245712525",
+   "lat": 38.793133,
+   "lon": 38.74563
+  },
+  {
+   "ilce": "KOVANCILAR",
+   "ad": "YENI KOVANCILAR ECZANESİ",
+   "adres": "ÇARSI MAH. ELAZIG CAD. NO:28",
+   "telefon": "04246113023",
+   "lat": 38.717724,
+   "lon": 39.86562
+  },
+  {
+   "ilce": "PALU",
+   "ad": "EYLÜL ECZANESİ",
+   "adres": "NUMUNE MAH.15 TEMMUZ DİRİLİŞ CAD. NO:20/1",
+   "telefon": "04246512569",
+   "lat": 38.693205,
+   "lon": 39.927578
+  }
+ ]
+}

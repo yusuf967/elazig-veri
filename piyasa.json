@@ -1,0 +1,173 @@
+{
+ "guncelleme": "2026-12-05T21:26:24.891Z",
+ "durum": "guncel",
+ "plan": "A",
+ "kaynak": "Truncgil Finans",
+ "kaynakUrl": "https://finans.truncgil.com/",
+ "sonBasari": "2026-12-05T21:26:24.891Z",
+ "kaynakGuncelleme": "2026-12-06T00:26:01+03:00",
+ "ogeler": [
+  {
+   "kod": "USD",
+   "ad": "Amerikan Doları",
+   "tur": "doviz",
+   "birim": "TRY",
+   "alis": 50.9806,
+   "satis": 50.9868,
+   "degisimYuzde": 0.21
+  },
+  {
+   "kod": "EUR",
+   "ad": "Euro",
+   "tur": "doviz",
+   "birim": "TRY",
+   "alis": 55.2511,
+   "satis": 55.2738,
+   "degisimYuzde": 0.18
+  },
+  {
+   "kod": "GBP",
+   "ad": "İngiliz Sterlini",
+   "tur": "doviz",
+   "birim": "TRY",
+   "alis": 66.2817,
+   "satis": 66.2923,
+   "degisimYuzde": 0.21
+  },
+  {
+   "kod": "GRAM",
+   "ad": "Gram Altın",
+   "tur": "altin",
+   "birim": "TRY",
+   "alis": 6207.42,
+   "satis": 6208.45,
+   "degisimYuzde": 1.4
+  },
+  {
+   "kod": "CEYREK",
+   "ad": "Çeyrek Altın",
+   "tur": "altin",
+   "birim": "TRY",
+   "alis": 10230,
+   "satis": 10414,
+   "degisimYuzde": 2.4
+  },
+  {
+   "kod": "YARIM",
+   "ad": "Yarım Altın",
+   "tur": "altin",
+   "birim": "TRY",
+   "alis": 20460,
+   "satis": 20701,
+   "degisimYuzde": 2.09
+  },
+  {
+   "kod": "TAM",
+   "ad": "Tam Altın",
+   "tur": "altin",
+   "birim": "TRY",
+   "alis": 40794,
+   "satis": 41338,
+   "degisimYuzde": 2.32
+  },
+  {
+   "kod": "CUMHURIYET",
+   "ad": "Cumhuriyet Altını",
+   "tur": "altin",
+   "birim": "TRY",
+   "alis": 41860,
+   "satis": 42319,
+   "degisimYuzde": 2.08
+  },
+  {
+   "kod": "ONS",
+   "ad": "Ons Altın",
+   "tur": "altin",
+   "birim": "USD",
+   "alis": 3786.94,
+   "satis": 3787.57,
+   "degisimYuzde": 1.19
+  },
+  {
+   "kod": "GUMUS",
+   "ad": "Gram Gümüş",
+   "tur": "gumus",
+   "birim": "TRY",
+   "alis": 75.76,
+   "satis": 75.84,
+   "degisimYuzde": 0.66
+  },
+  {
+   "kod": "ATA",
+   "ad": "Ata Altın",
+   "tur": "altin",
+   "birim": "TRY",
+   "alis": 41860,
+   "satis": 42319,
+   "degisimYuzde": 2.08
+  },
+  {
+   "kod": "YIA",
+   "ad": "22 Ayar Bilezik",
+   "tur": "altin",
+   "birim": "TRY",
+   "alis": 5709.47,
+   "satis": 5928.17,
+   "degisimYuzde": 2.08
+  },
+  {
+   "kod": "HAS",
+   "ad": "Has Altın",
+   "tur": "altin",
+   "birim": "TRY",
+   "alis": 6176.38,
+   "satis": 6177.41,
+   "degisimYuzde": 1.4
+  },
+  {
+   "kod": "RESAT",
+   "ad": "Reşat Altın",
+   "tur": "altin",
+   "birim": "TRY",
+   "alis": 41860,
+   "satis": 42319,
+   "degisimYuzde": 2.08
+  },
+  {
+   "kod": "BESLI",
+   "ad": "Beşli Altın",
+   "tur": "altin",
+   "birim": "TRY",
+   "alis": 200176.08,
+   "satis": 204091.97,
+   "degisimYuzde": -0.15
+  },
+  {
+   "kod": "GREMSE",
+   "ad": "Gremse Altın",
+   "tur": "altin",
+   "birim": "TRY",
+   "alis": 101356,
+   "satis": 103503,
+   "degisimYuzde": 2.08
+  },
+  {
+   "kod": "AYAR18",
+   "ad": "18 Ayar Altın",
+   "tur": "altin",
+   "birim": "TRY",
+   "alis": 4336,
+   "satis": 5070,
+   "degisimYuzde": 1.91
+  },
+  {
+   "kod": "AYAR14",
+   "ad": "14 Ayar Altın",
+   "tur": "altin",
+   "birim": "TRY",
+   "alis": 3424.75,
+   "satis": 4613.1,
+   "degisimYuzde": 1.84
+  }
+ ]
+}
