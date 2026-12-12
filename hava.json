@@ -1,0 +1,302 @@
+{
+ "guncelleme": "2026-12-12T01:49:07.217Z",
+ "durum": "guncel",
+ "plan": "A",
+ "kaynak": "MET Norway",
+ "kaynakUrl": "https://api.met.no",
+ "sonBasari": "2026-12-12T01:49:07.217Z",
+ "now": {
+  "time": "2026-12-12T05:00",
+  "temp": -0.5,
+  "wind": 6.1,
+  "humidity": 93,
+  "symbol": "cloudy",
+  "rain": 0,
+  "day": false,
+  "feels": -2.6
+ },
+ "days": [
+  {
+   "date": "2026-12-12",
+   "symbol": "cloudy",
+   "max": 2.9,
+   "min": -0.6,
+   "rain": 0.4,
+   "sunrise": "2026-12-12T07:31",
+   "sunset": "2026-12-12T17:01"
+  },
+  {
+   "date": "2026-12-13",
+   "symbol": "partlycloudy_day",
+   "max": 6.1,
+   "min": 0.4,
+   "rain": 0.2,
+   "sunrise": "2026-12-13T07:32",
+   "sunset": "2026-12-13T17:02"
+  },
+  {
+   "date": "2026-12-14",
+   "symbol": "lightrain",
+   "max": 3.1,
+   "min": 0.4,
+   "rain": 2.9,
+   "sunrise": null,
+   "sunset": null
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "cloudy",
+   "max": 7.3,
+   "min": 0.2,
+   "rain": 0,
+   "sunrise": null,
+   "sunset": null
+  },
+  {
+   "date": "2026-12-16",
+   "symbol": "cloudy",
+   "max": 5.9,
+   "min": 0.4,
+   "rain": 0,
+   "sunrise": null,
+   "sunset": null
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "fair_day",
+   "max": 2.5,
+   "min": -2.9,
+   "rain": 0,
+   "sunrise": null,
+   "sunset": null
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "partlycloudy_day",
+   "max": 2.7,
+   "min": -5.3,
+   "rain": 0,
+   "sunrise": null,
+   "sunset": null
+  }
+ ],
+ "lisans": "CC BY 4.0",
+ "ogeler": [
+  {
+   "time": "2026-12-12T05:00",
+   "temp": -0.5,
+   "wind": 6.1,
+   "humidity": 93,
+   "symbol": "cloudy",
+   "rain": 0,
+   "day": false
+  },
+  {
+   "time": "2026-12-12T06:00",
+   "temp": -0.3,
+   "wind": 6.8,
+   "humidity": 93,
+   "symbol": "cloudy",
+   "rain": 0,
+   "day": false
+  },
+  {
+   "time": "2026-12-12T07:00",
+   "temp": -0.1,
+   "wind": 6.8,
+   "humidity": 93,
+   "symbol": "cloudy",
+   "rain": 0,
+   "day": true
+  },
+  {
+   "time": "2026-12-12T08:00",
+   "temp": 0.1,
+   "wind": 7.2,
+   "humidity": 92,
+   "symbol": "cloudy",
+   "rain": 0,
+   "day": true
+  },
+  {
+   "time": "2026-12-12T09:00",
+   "temp": 0.8,
+   "wind": 8.3,
+   "humidity": 88,
+   "symbol": "cloudy",
+   "rain": 0,
+   "day": true
+  },
+  {
+   "time": "2026-12-12T10:00",
+   "temp": 1.4,
+   "wind": 9.7,
+   "humidity": 85,
+   "symbol": "cloudy",
+   "rain": 0,
+   "day": true
+  },
+  {
+   "time": "2026-12-12T11:00",
+   "temp": 1.8,
+   "wind": 11.2,
+   "humidity": 84,
+   "symbol": "cloudy",
+   "rain": 0,
+   "day": true
+  },
+  {
+   "time": "2026-12-12T12:00",
+   "temp": 2.1,
+   "wind": 11.2,
+   "humidity": 82,
+   "symbol": "cloudy",
+   "rain": 0,
+   "day": true
+  },
+  {
+   "time": "2026-12-12T13:00",
+   "temp": 2.7,
+   "wind": 11.9,
+   "humidity": 79,
+   "symbol": "cloudy",
+   "rain": 0,
+   "day": true
+  },
+  {
+   "time": "2026-12-12T14:00",
+   "temp": 2.8,
+   "wind": 13,
+   "humidity": 79,
+   "symbol": "cloudy",
+   "rain": 0,
+   "day": true
+  },
+  {
+   "time": "2026-12-12T15:00",
+   "temp": 2.9,
+   "wind": 12.6,
+   "humidity": 79,
+   "symbol": "cloudy",
+   "rain": 0,
+   "day": true
+  },
+  {
+   "time": "2026-12-12T16:00",
+   "temp": 2.7,
+   "wind": 11.2,
+   "humidity": 80,
+   "symbol": "cloudy",
+   "rain": 0,
+   "day": true
+  },
+  {
+   "time": "2026-12-12T17:00",
+   "temp": 2.1,
+   "wind": 9.7,
+   "humidity": 84,
+   "symbol": "cloudy",
+   "rain": 0,
+   "day": true
+  },
+  {
+   "time": "2026-12-12T18:00",
+   "temp": 1.9,
+   "wind": 9,
+   "humidity": 85,
+   "symbol": "cloudy",
+   "rain": 0,
+   "day": false
+  },
+  {
+   "time": "2026-12-12T19:00",
+   "temp": 1.8,
+   "wind": 9.7,
+   "humidity": 86,
+   "symbol": "cloudy",
+   "rain": 0,
+   "day": false
+  },
+  {
+   "time": "2026-12-12T20:00",
+   "temp": 1.9,
+   "wind": 9.7,
+   "humidity": 87,
+   "symbol": "cloudy",
+   "rain": 0,
+   "day": false
+  },
+  {
+   "time": "2026-12-12T21:00",
+   "temp": 1.9,
+   "wind": 10.8,
+   "humidity": 88,
+   "symbol": "lightsleet",
+   "rain": 0.2,
+   "day": false
+  },
+  {
+   "time": "2026-12-12T22:00",
+   "temp": 1.5,
+   "wind": 9,
+   "humidity": 94,
+   "symbol": "lightsleet",
+   "rain": 0.2,
+   "day": false
+  },
+  {
+   "time": "2026-12-12T23:00",
+   "temp": 1.5,
+   "wind": 8.6,
+   "humidity": 96,
+   "symbol": "cloudy",
+   "rain": 0,
+   "day": false
+  },
+  {
+   "time": "2026-12-13T00:00",
+   "temp": 1.6,
+   "wind": 9.4,
+   "humidity": 96,
+   "symbol": "cloudy",
+   "rain": 0,
+   "day": false
+  },
+  {
+   "time": "2026-12-13T01:00",
+   "temp": 1.1,
+   "wind": 9.4,
+   "humidity": 96,
+   "symbol": "cloudy",
+   "rain": 0,
+   "day": false
+  },
+  {
+   "time": "2026-12-13T02:00",
+   "temp": 1.1,
+   "wind": 8.3,
+   "humidity": 97,
+   "symbol": "cloudy",
+   "rain": 0,
+   "day": false
+  },
+  {
+   "time": "2026-12-13T03:00",
+   "temp": 1,
+   "wind": 7.9,
+   "humidity": 97,
+   "symbol": "fog",
+   "rain": 0,
+   "day": false
+  },
+  {
+   "time": "2026-12-13T04:00",
+   "temp": 1.1,
+   "wind": 7.2,
+   "humidity": 97,
+   "symbol": "fog",
+   "rain": 0,
+   "day": false
+  }
+ ]
+}

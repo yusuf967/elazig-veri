@@ -1,0 +1,84 @@
+{
+ "guncelleme": "2026-12-12T07:43:09.637Z",
+ "durum": "guncel",
+ "plan": "A",
+ "kaynak": "Elazığ Eczacı Odası",
+ "kaynakUrl": "https://www.elazigeczaciodasi.org.tr/nobetci-eczaneler/elazig",
+ "sonBasari": "2026-12-12T07:43:09.637Z",
+ "not": "Hafta içi 18:00 - ertesi gün 08:30; Cumartesi 13:00 - Pazar 08:30; Pazar 08:30 - Pazartesi 08:30 (oda sayfasındaki açıklama). Listede olmayan ilçeler için oda sayfasına bakın.",
+ "nobetGunu": "2026-12-12",
+ "ogeler": [
+  {
+   "ilce": "MERKEZ",
+   "ad": "BAHÇECİ ECZANESİ",
+   "adres": "ELAZIĞ FETHİ SEKİN ŞEHİR HASTANESİ POLİKLİNİKLER KARŞISI DOĞUKENT MAH.AHMET YESEVİ CAD.NO:11/AE",
+   "telefon": "04242340708",
+   "lat": 38.687346,
+   "lon": 39.271032
+  },
+  {
+   "ilce": "MERKEZ",
+   "ad": "SERAP ECZANESİ",
+   "adres": "BANKALAR CADDESİ TURİSTİK OTEL YANI İCADİYE MAH.HÜRRİYET CAD. NO:43/1",
+   "telefon": "04242388288",
+   "lat": 38.674297,
+   "lon": 39.226604
+  },
+  {
+   "ilce": "MERKEZ",
+   "ad": "ONUR ECZANESİ",
+   "adres": "ÜNIVERSITE MAH. YAHYA KEMAL CAD. NO:56/B",
+   "telefon": "04242333477",
+   "lat": 38.681517,
+   "lon": 39.206987
+  },
+  {
+   "ilce": "MERKEZ",
+   "ad": "YESILKENT ECZANESİ",
+   "adres": "CUMHURIYET MAH. GENERAL HULUSI SAYIN CAD. YESILKENT SITESI LALE APT. NO:133/D",
+   "telefon": "04242480939",
+   "lat": 38.674989,
+   "lon": 39.162766
+  },
+  {
+   "ilce": "BASKİL",
+   "ad": "ŞİFA ECZANESİ",
+   "adres": "CANBEYLER MAH.KIBRIS ŞEHİTLERİ CAD.NO:159/2",
+   "telefon": "05444748723",
+   "lat": 38.567777,
+   "lon": 38.823316
+  },
+  {
+   "ilce": "KARAKOÇAN",
+   "ad": "CANNUR ECZANESİ",
+   "adres": "YENI MAHALLE HÜKÜMET MEYDANI NO:6/1",
+   "telefon": "04247115252",
+   "lat": 38.954102,
+   "lon": 40.037537
+  },
+  {
+   "ilce": "KEBAN",
+   "ad": "KEBAN ECZANESİ",
+   "adres": "DEĞİRMENBAŞI MAH. ŞEHİT GENERAL POLAT HAŞİMOV CAD.NO:299",
+   "telefon": "04245712300",
+   "lat": 38.793201,
+   "lon": 38.745569
+  },
+  {
+   "ilce": "KOVANCILAR",
+   "ad": "ESRA ECZANESİ",
+   "adres": "çaybaşı mah.değirmen cad.no:58",
+   "telefon": "04246114445",
+   "lat": 38.721336,
+   "lon": 39.856622
+  },
+  {
+   "ilce": "PALU",
+   "ad": "PALU ECZANESİ",
+   "adres": "NUMUNE MAH.CUMHURİYET BLV.NO:16",
+   "telefon": "04246512040",
+   "lat": 38.693169,
+   "lon": 39.927802
+  }
+ ]
+}
