@@ -6,10 +6,15 @@
 // Sonunda public/durum.json yazılır (her betiğin son başarılı zamanı, kullanılan plan ve son hatası) — uygulama bayatlığı
 // buradan ya da her dosyadaki "durum"/"sonBasari" alanlarından gösterebilir.
 // Betikler arasında kısa bekleme vardır (aynı siteye art arda yüklenmemek için).
-// Çıkış kodu: hepsi başarısızsa 1, aksi halde 0 (kısmi hata iş akışını kırmasın; durum.json'a yazılır).
+// Çıkış kodu: yalnız gruptaki HER betik bu çalıştırmada düştüyse VE her birinin son başarısı KALICI_HATA_MS'den
+// eskiyse 1. Geçici kaynak hatası (tek betikli gruplarda da) iş akışını kırmızı yapmaz, "Run failed" postası
+// gelmez; hata durum.json'a yazılır. Bir gündür hiç çalışmayan betik ise kırmızı olur, gözden kaçmaz.
 import { readFile, writeFile, mkdir, readdir, unlink } from 'node:fs/promises';
 import path from 'node:path';
 import { PUBLIC, bekle } from './lib/ortak.mjs';
+
+/** Bu süreden uzun süredir başarı yoksa hata kalıcı sayılır. */
+export const KALICI_HATA_MS = 24 * 3600e3;
 
 export const BETIKLER = [
   'eczane',
@@ -24,6 +29,7 @@ export const BETIKLER = [
   'piyasa-gecmis',
   'hava',
   'elazigspor',
+  'namaz',
 ];
 
 // Sıklıklar .github/workflows/veri.yml'deki cron satırlarıyla eşleşir.
@@ -32,7 +38,7 @@ export const GRUPLAR = {
   eczane: ['eczane'], // günde 3
   orta: ['elektrik-kesintileri'], // 3 saatte bir
   seyrek: ['vefat', 'is-ilanlari', 'etkinlikler', 'su-kesintileri', 'yemekhane'], // 6 saatte bir
-  gunluk: ['elazigspor'],
+  gunluk: ['elazigspor', 'namaz'], // namaz: Diyanet'in resmî takvimi, günde 1 istek
   macgunu: ['elazigspor'], // TR 12-23 her 10 dk; yalnız maçtan sonraki 8 saatte, skor/olay/cetvel beklenirken istek atar
   macsonu: ['elazigspor'], // her gün TR 15-23 saat başı; yalnız biten maçın skoru bekleniyorsa istek atar // günde 1 (TR 06:30)
 };
@@ -68,6 +74,7 @@ async function main() {
   } catch { /* klasör yoksa */ }
 
   let basarili = 0;
+  let kalici = 0;
   for (const [i, ad] of liste.entries()) {
     if (i) await bekle(1000);
     const bas = Date.now();
@@ -84,6 +91,8 @@ async function main() {
     } catch (e) {
       kayit.sonHata = { zaman: new Date().toISOString(), mesaj: String(e?.message || e).slice(0, 300) };
       console.error(`✖ ${ad}: ${kayit.sonHata.mesaj}`);
+      const son = Date.parse(kayit.sonBasari || '');
+      if (!Number.isFinite(son) || Date.now() - son > KALICI_HATA_MS) kalici++;
     }
     kayit.sureMs = Date.now() - bas;
     durum[ad] = kayit;
@@ -92,7 +101,12 @@ async function main() {
   await mkdir(PUBLIC, { recursive: true });
   await writeFile(durumYolu, JSON.stringify({ guncelleme: new Date().toISOString(), betikler: durum }, null, 1), 'utf8');
   console.log(`\n${basarili}/${liste.length} betik başarılı.`);
-  if (basarili === 0) process.exitCode = 1;
+  if (basarili === 0 && kalici === liste.length) {
+    console.error(`Tüm betikler ${KALICI_HATA_MS / 3600e3} saattir başarısız: iş akışı hata veriyor.`);
+    process.exitCode = 1;
+  } else if (basarili < liste.length) {
+    console.warn('Geçici hata: önceki dosyalar korundu, ayrıntı durum.json\'da.');
+  }
 }
 
 main().catch((e) => { console.error(e); process.exitCode = 1; });

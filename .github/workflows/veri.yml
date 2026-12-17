@@ -12,10 +12,14 @@
 # Notlar:
 #  - Cron UTC'dir (Türkiye = UTC+3). GitHub zamanlanmış işleri 5-20 dk gecikebilir, yoğunlukta atlayabilir.
 #  - Sıklıklar (TR = UTC+3): sik (deprem, piyasa, hava; açık API'ler) 30 dk; eczane günde 3; orta (elektrik kesintileri)
-#    3 saatte bir; seyrek (vefat, iş ilanları, etkinlikler, su kesintileri, yemekhane) 6 saatte bir; gunluk (elazigspor) günde 1.
+#    3 saatte bir; seyrek (vefat, iş ilanları, etkinlikler, su kesintileri, yemekhane) 6 saatte bir; gunluk (elazigspor, namaz) günde 1.
 #    Kazınan siteler zorlanmaz.
 #  - */30 sıklığı ayda ~1500 çalıştırma eder: GENEL (public) depoda ücretsiz/sınırsızdır; ÖZEL depoda 2000 dk/ay kotası aşılır.
 #  - Genel depoda 60 gün etkinlik olmazsa GitHub zamanlanmış işleri kapatır; Actions sekmesinden tekrar açılır.
+#  - GitHub cron'u sık atladığı için "sik" grubu DIŞARIDAN da tetiklenir (cron-job.org veya Supabase pg_cron,
+#    workflow_dispatch grup=sik, 15 dk). Kurulum: veri/README.md > "Zamanlanmış işlerin atlanması".
+#    Aşağıdaki cron satırları yedek olarak kalır.
+#  - İş yalnız gruptaki her betik 24 saattir başarısızsa kırmızı olur (run-all.mjs); geçici hata yeşil kalır.
 
 name: veri
 
@@ -66,17 +70,17 @@ jobs:
     timeout-minutes: 15
     steps:
       - name: Betikleri al
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Önceki JSON'ları al (gh-pages)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         continue-on-error: true   # ilk çalıştırmada gh-pages yoktur
         with:
           ref: gh-pages
           path: veri/public
 
       - name: Node 22
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
           node-version: '22'
 
@@ -102,6 +106,8 @@ jobs:
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+          # piyasa-gecmis: fiyat geçmişini Supabase piyasa_gecmis tablosuna yazar (canli.yml ile aynı gizli ayar)
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
           ELAZIGSPOR_KIP: ${{ (steps.grup.outputs.ad == 'macsonu' || steps.grup.outputs.ad == 'macgunu') && steps.grup.outputs.ad || '' }}
         run: |
           if [ "${{ steps.grup.outputs.ad }}" = "hepsi" ]; then node run-all.mjs; else node run-all.mjs --grup "${{ steps.grup.outputs.ad }}"; fi

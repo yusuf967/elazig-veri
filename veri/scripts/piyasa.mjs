@@ -1,4 +1,4 @@
-// Altın ve döviz.
+// Altın, döviz ve BIST 100 endeksi (v4'ten, ~15 dk gecikmeli).
 //  A: Truncgil Finans (finans.truncgil.com) ücretsiz/anahtarsız JSON, v4 + v1 (ikisinden biri yeterli).
 //  B: Frankfurter (api.frankfurter.dev, ECB referans kurları) — YALNIZ USD/EUR/GBP; altın bu kaynakta yok.
 //     Günlük referans kurudur: alis=null, satis=kur, degisimYuzde=önceki iş gününe göre.
@@ -43,6 +43,8 @@ const KALEMLER = [
   ['GREMSE', 'GREMSEALTIN', 'gremse-altin', 'Gremse Altın', 'altin', 'TRY'],
   ['AYAR18', '18AYARALTIN', '18-ayar-altin', '18 Ayar Altın', 'altin', 'TRY'],
   ['AYAR14', '14AYARALTIN', '14-ayar-altin', '14 Ayar Altın', 'altin', 'TRY'],
+  // BIST 100 endeksi yalnız v4'te var (v1 anahtarı yok); ~15 dk gecikmeli, birim endeks puanı. Alış yok.
+  ['XU100', 'XU100', null, 'BIST 100', 'borsa', 'puan'],
 ];
 
 async function truncgil() {
@@ -56,7 +58,7 @@ async function truncgil() {
     let alis = null, satis = null, degisim = null;
     const x4 = b?.[k4];
     if (x4 && Number(x4.Selling) > 0) { alis = Number(x4.Buying) || null; satis = Number(x4.Selling); degisim = Number(x4.Change); }
-    const x1 = a?.[k1];
+    const x1 = k1 ? a?.[k1] : null;
     if ((!satis || satis <= 0) && x1) { alis = trSayi(x1['Alış']); satis = trSayi(x1['Satış']); degisim = yuzde(x1['Değişim']); }
     if (satis > 0) ogeler.push({ kod, ad, tur, birim, alis, satis, degisimYuzde: degisim });
   }

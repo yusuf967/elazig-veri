@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { anlikGoruntu, birlestir, frankfurterCevir, oneEkle, seyrelt, yerelSatislar } from '../scripts/piyasa-gecmis.mjs';
+import { anlikGoruntu, birlestir, frankfurterCevir, oneEkle, seyrelt, supabaseSatirlari, yerelSatislar } from '../scripts/piyasa-gecmis.mjs';
 
 const DK = 60, SAAT = 3600, GUN = 86400;
 // 2026-11-22 12:00 TR
@@ -95,4 +95,39 @@ test('birleştirme: önceki + görüntü + geri doldurma', () => {
   assert.deepEqual(k['gram-altin'], [[SIMDI, 6300]]);
   assert.equal(k.bilinmeyen, undefined);
   assert.equal(k.EUR, undefined);
+});
+
+test('Supabase: tüm kalemler (BIST dahil) anlık görüntüde, yerel fiyat öncelikli', async () => {
+  const { TUM_KALEMLER } = await import('../scripts/piyasa-gecmis.mjs');
+  const piyasa = {
+    durum: 'guncel',
+    guncelleme: new Date((SIMDI - 60) * 1000).toISOString(),
+    ogeler: [
+      { kod: 'GRAM', satis: 6000 }, { kod: 'XU100', satis: 10898.94 }, { kod: 'ONS', satis: 4300.5 },
+      { kod: 'USD', satis: 51.31254 }, { kod: 'AYAR18', satis: 4700 },
+    ],
+  };
+  const yerel = { ogeler: [{ kod: 'gram-altin', satis: 6101.23 }, { kod: 'ceyrek-altin', satis: 10301 }, { kod: 'yarim-altin', satis: 20601 }, { kod: '22-ayar-bilezik', satis: 6031 }] };
+  const g = anlikGoruntu(piyasa, yerel, SIMDI, TUM_KALEMLER);
+  assert.equal(g['gram-altin'], 6101.23);
+  assert.equal(g.XU100, 10898.94);
+  assert.equal(g.ons, 4300.5);
+  assert.equal(g['18-ayar-altin'], 4700);
+  assert.equal(g.USD, 51.3125);
+  // JSON dosyası için varsayılan liste BIST'i içermez
+  assert.equal(anlikGoruntu(piyasa, yerel, SIMDI).XU100, undefined);
+});
+
+test('Supabase satırları: görüntü + ilk aktarımda dosya geçmişi, tekrar eden (kalem, zaman) tekilleşir', () => {
+  const dosya = { USD: [[SIMDI - 2 * GUN, 50], [SIMDI, 51]], 'gram-altin': [[SIMDI - SAAT, 6000], [SIMDI - SAAT + 1, -5]] };
+  const s = supabaseSatirlari({ USD: 51.5, XU100: 10900 }, SIMDI, dosya);
+  const anahtar = s.map((x) => `${x.kalem}|${x.zaman}|${x.deger}`).sort();
+  assert.deepEqual(anahtar, [
+    `USD|${new Date((SIMDI - 2 * GUN) * 1000).toISOString()}|50`,
+    `USD|${new Date(SIMDI * 1000).toISOString()}|51.5`,
+    `XU100|${new Date(SIMDI * 1000).toISOString()}|10900`,
+    `gram-altin|${new Date((SIMDI - SAAT) * 1000).toISOString()}|6000`,
+  ].sort());
+  assert.deepEqual(supabaseSatirlari(null, SIMDI), []);
+  assert.equal(supabaseSatirlari({ USD: 51 }, SIMDI).length, 1);
 });

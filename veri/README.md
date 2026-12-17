@@ -170,6 +170,7 @@ GET https://servisnet.afad.gov.tr/apigateway/deprem/apiv2/event/filter
 | `etkinlikler.json` | Elazığ Belediyesi /etkinlikler/ | HTML, 1 sayfa | seyrek |
 | `su-kesintileri.json` | Elazığ Belediyesi haber + duyuru listeleri | anahtar kelime süzgeci, 2 sayfa | seyrek |
 | `yemekhane.json` | Fırat Üniversitesi SKS / unievi.firat.edu.tr | HTML, 1 sayfa | seyrek |
+| `namaz.json` | Diyanet ilçe sayfası (Elazığ merkez 9432; B: ezanvakti.emushaf.net aynası) | HTML, 1 sayfa (yıllık tablo); yıl sonunda gelecek ocak aynadan tamamlanır | gunluk: günde 1 (TR 06:30) |
 | `durum.json` | run-all | — | her çalıştırma |
 
 ### Şemalar (TypeScript)
@@ -286,11 +287,13 @@ interface Deprem {
 // Son 7 gün, 150 km, en yeni önce, en fazla 300. B (EMSC): id "EMSC-<unid>", yer bölge adı (İngilizce), il/ilce/mahalle null.
 
 // piyasa.json — VeriDosyasi<PiyasaKalemi> & { kaynakGuncelleme: string | null }
+// namaz.json — VeriDosyasi<{ tarih: 'YYYY-MM-DD'; imsak; gunes; ogle; ikindi; aksam; yatsi: 'HH:MM' }> & { ilce, ilceId }
+//   Dünden itibaren gelecek günler (Diyanet yıllık tablosu + yıl sonunda aynadan gelecek ocak), tarihe göre sıralı.
 interface PiyasaKalemi {
-  kod: 'USD' | 'EUR' | 'GBP' | 'GRAM' | 'CEYREK' | 'YARIM' | 'TAM' | 'CUMHURIYET' | 'ONS' | 'GUMUS';
+  kod: 'USD' | 'EUR' | 'GBP' | 'GRAM' | 'CEYREK' | 'YARIM' | 'TAM' | 'CUMHURIYET' | 'ONS' | 'GUMUS' | 'XU100' | …;
   ad: string;            // "Çeyrek Altın"
-  tur: 'doviz' | 'altin' | 'gumus';
-  birim: 'TRY' | 'USD';  // ONS USD'dir
+  tur: 'doviz' | 'altin' | 'gumus' | 'borsa';
+  birim: 'TRY' | 'USD' | 'puan';  // ONS USD'dir; XU100 (BIST 100, ~15 dk gecikmeli) endeks puanı, alis=null
   alis: number | null;
   satis: number;
   degisimYuzde: number | null; // -0.64
@@ -344,7 +347,52 @@ Bir site erişimi kapatırsa (403/429) o çalıştırmada ona bir daha istek at�
 
 Bazı betikler adres ve ayarlarını koddan değil, depo ayarlarındaki gizli değişkenlerden okur:
 `SUPABASE_URL`, `SUPABASE_KEY` (yönetici paneli ayarlarını okumak için, herkese açık anahtar).
+`SUPABASE_SERVICE_KEY` (gizli anahtar): `piyasa-gecmis` her çalıştırmada tüm piyasa kalemlerinin fiyatını
+Supabase `piyasa_gecmis` tablosuna yazar ve seyreltir (son 2 gün 30 dk, 30 güne kadar saatlik, sonrası günlük, süresiz).
+Tablo: uygulama deposu `supabase/piyasa-gecmis.sql`. İlk başarılı yazımda `piyasa-gecmis.json`'daki mevcut geçmiş de
+bir kez aktarılır. Anahtar yoksa ya da Supabase hata verirse yalnız JSON yazılır (son durum dosyadaki `supabase` alanında).
 Tanımlı değilse ilgili betik atlanır, önceki dosya korunur.
+
+## Zamanlanmış işlerin atlanması: dışarıdan tetikleme
+
+GitHub zamanlanmış (cron) işleri yoğunlukta geciktirir ve sıkça atlar: günde ~145 beklenen koşudan 9-19'u
+çalışabiliyor. Sık grup (deprem, piyasa, hava) için iş akışı dışarıdan, `workflow_dispatch` ile tetiklenir;
+cron satırları yedek olarak kalır (ikisi aynı anda gelirse `concurrency` sıraya koyar, veri bozulmaz).
+
+1. **Jeton:** GitHub > Settings > Developer settings > Fine-grained tokens > Generate.
+   Repository access: yalnız `elazig-veri`. Permissions > Repository > **Actions: Read and write** (başka izin yok).
+   Süresini 1 yıl verin, takvime yenileme hatırlatması koyun.
+2. **Tetikleyici** (ikisinden biri):
+   - **cron-job.org** (ücretsiz): yeni iş, her 15 dakikada bir, istek:
+     ```
+     POST https://api.github.com/repos/yusuf967/elazig-veri/actions/workflows/veri.yml/dispatches
+     Accept: application/vnd.github+json
+     Authorization: Bearer <JETON>
+     X-GitHub-Api-Version: 2022-11-28
+     Content-Type: application/json
+
+     {"ref":"main","inputs":{"grup":"sik"}}
+     ```
+     Başarılı yanıt `204 No Content`. cron-job.org'da "Treat redirects/2xx as success" varsayılanı yeterli.
+   - **Supabase pg_cron + pg_net** (projede zaten var): Dashboard > Integrations'tan `pg_cron` ve `pg_net`'i açın;
+     jetonu Vault'a koyun (`select vault.create_secret('<JETON>', 'github_veri_jetonu');`), sonra:
+     ```sql
+     select cron.schedule('veri-sik', '*/15 * * * *', $
+       select net.http_post(
+         url := 'https://api.github.com/repos/yusuf967/elazig-veri/actions/workflows/veri.yml/dispatches',
+         headers := jsonb_build_object(
+           'Accept', 'application/vnd.github+json',
+           'Authorization', 'Bearer ' || (select decrypted_secret from vault.decrypted_secrets where name = 'github_veri_jetonu'),
+           'X-GitHub-Api-Version', '2022-11-28',
+           'User-Agent', 'veri-tetik'),
+         body := '{"ref":"main","inputs":{"grup":"sik"}}'::jsonb);
+     $);
+     ```
+     Durdurmak için: `select cron.unschedule('veri-sik');`
+3. **Doğrulama:** Actions > veri sekmesinde "workflow_dispatch" olayıyla 15 dakikada bir koşu görünmeli.
+
+Not: 15 dakika ayda ~2900 koşu demek; depo genel (public) olduğu için Actions dakikası ücretsizdir. Depo özel
+yapılırsa aralığı 30 dakikaya çıkarın.
 
 ## Yerelde çalıştırma
 
