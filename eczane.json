@@ -1,0 +1,84 @@
+{
+ "guncelleme": "2026-12-19T12:48:25.350Z",
+ "durum": "guncel",
+ "plan": "A",
+ "kaynak": "Elazığ Eczacı Odası",
+ "kaynakUrl": "https://www.elazigeczaciodasi.org.tr/nobetci-eczaneler/elazig",
+ "sonBasari": "2026-12-19T12:48:25.350Z",
+ "not": "Hafta içi 18:00 - ertesi gün 08:30; Cumartesi 13:00 - Pazar 08:30; Pazar 08:30 - Pazartesi 08:30 (oda sayfasındaki açıklama). Listede olmayan ilçeler için oda sayfasına bakın.",
+ "nobetGunu": "2026-12-19",
+ "ogeler": [
+  {
+   "ilce": "MERKEZ",
+   "ad": "DEMIR ECZANESİ",
+   "adres": "ÖZEL MEDİLİNE HASTANESİ KARŞISI RIZAİYE MAH.YUNUS EMRE BLV.NO:134/5-6",
+   "telefon": "04242474848",
+   "lat": 38.683597,
+   "lon": 39.225669
+  },
+  {
+   "ilce": "MERKEZ",
+   "ad": "AYSE ECZANESİ",
+   "adres": "VALİ FAHRİ BEY CAD.MİSAŞ KARŞISI NAİLBEY MAH. VALİ FAHRİ BEY CAD. NO:34/A ELAZIĞ",
+   "telefon": "04242338616",
+   "lat": 38.674343,
+   "lon": 39.219813
+  },
+  {
+   "ilce": "MERKEZ",
+   "ad": "NURCAN ECZANESİ",
+   "adres": "ÜNİVERSİTE MAH. YAHYA KEMAL CAD. NO:50/A",
+   "telefon": "04242369202",
+   "lat": 38.680376,
+   "lon": 39.207198
+  },
+  {
+   "ilce": "MERKEZ",
+   "ad": "BAŞAK ECZANESİ",
+   "adres": "NAİLBEY MAH. GNR.ABDULLAH ALPDOĞAN CAD. NO:44/D (Akpınar cami 50 metre altı)",
+   "telefon": "04242362568",
+   "lat": 38.670524,
+   "lon": 39.22007
+  },
+  {
+   "ilce": "BASKİL",
+   "ad": "BASKİL ECZANESİ",
+   "adres": "PTT KATŞISI ZİRAAT BANKASI YANI CANBEYLER MAH. ELAZIĞ CAD. NO:21/A",
+   "telefon": "04245112233",
+   "lat": 38.567489,
+   "lon": 38.823188
+  },
+  {
+   "ilce": "KARAKOÇAN",
+   "ad": "SAĞLIK ECZANESİ",
+   "adres": "KIRKPINAR MAH.HASTANE CAD.NO:12",
+   "telefon": "04247112525",
+   "lat": 38.946633,
+   "lon": 40.048619
+  },
+  {
+   "ilce": "KEBAN",
+   "ad": "TAŞKIN ECZANESİ",
+   "adres": "DEĞİRMENBAŞI MAH.GENERAL POLAT HAŞİMOV CAD. NO:10",
+   "telefon": "04245712525",
+   "lat": 38.793133,
+   "lon": 38.74563
+  },
+  {
+   "ilce": "KOVANCILAR",
+   "ad": "FURKAN ECZANESİ",
+   "adres": "TUNA MAH.SAĞLIK CAD. NO:46/A",
+   "telefon": "04246114133",
+   "lat": 38.721617,
+   "lon": 39.865111
+  },
+  {
+   "ilce": "PALU",
+   "ad": "ONUR ECZANESİ",
+   "adres": "NUMUNE MAH CUMHURİYET BULVARI PALU BELEDİYESİ HİZMET BİNASI BLOK NO:4/5",
+   "telefon": "04246512310",
+   "lat": 38.693661,
+   "lon": 39.928305
+  }
+ ]
+}
