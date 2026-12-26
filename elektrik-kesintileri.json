@@ -1,0 +1,1063 @@
+{
+ "guncelleme": "2026-12-26T10:15:07.483Z",
+ "durum": "guncel",
+ "plan": "A",
+ "kaynak": "Fırat EDAŞ",
+ "kaynakUrl": "https://www.firatedas.com.tr/BilgiDanisma/BakimProgramiveKesintiListesi",
+ "sonBasari": "2026-12-26T10:15:07.483Z",
+ "ogeler": [
+  {
+   "ilce": "KARAKOÇAN",
+   "tarih": "2026-12-26",
+   "baslangic": "09:00",
+   "bitis": "15:00",
+   "baslangicIso": "2026-12-26T09:00:00+03:00",
+   "bitisIso": "2026-12-26T15:00:00+03:00",
+   "neden": "Yatırım Çalışması",
+   "bolgeler": [
+    "YENİKÖY KÖYÜ"
+   ],
+   "eklenme": "2026-12-23"
+  },
+  {
+   "ilce": "KOVANCILAR",
+   "tarih": "2026-12-26",
+   "baslangic": "09:00",
+   "bitis": "17:00",
+   "baslangicIso": "2026-12-26T09:00:00+03:00",
+   "bitisIso": "2026-12-26T17:00:00+03:00",
+   "neden": "İşletme Bakım Çalışması (Müteahhit)",
+   "bolgeler": [
+    "BAĞLAR MAH.",
+    "ÇAKIRKAŞ KÖYÜ CUMHURİYET MEVKİİ",
+    "ÇAKIRKAŞ KÖYÜ HOŞMAT MEVKİİ",
+    "ÇAKIRKAŞ KÖYÜ YOL BÜKÜ MEVKİİ",
+    "AŞAĞIMİRAHMET KÖYÜ",
+    "DEMİRCİ KÖYÜ",
+    "İSAAĞAMEZRASI KÖYÜ",
+    "KARAMAN KÖYÜ",
+    "KARASUNGUR KÖYÜ",
+    "KARASUNGUR KÖYÜ KEMAŞLI MEZRA",
+    "SARIBUĞDAY KÖYÜ",
+    "ŞENOVA KÖYÜ",
+    "YUKARIMİRAHMET KÖYÜ"
+   ],
+   "eklenme": "2026-12-21"
+  },
+  {
+   "ilce": "MADEN",
+   "tarih": "2026-12-26",
+   "baslangic": "09:00",
+   "bitis": "16:30",
+   "baslangicIso": "2026-12-26T09:00:00+03:00",
+   "bitisIso": "2026-12-26T16:30:00+03:00",
+   "neden": "Yatırım Çalışması",
+   "bolgeler": [
+    "KAŞLICA KÖYÜ GÜNBAĞI MEZRA",
+    "KAŞLICA KÖYÜ BÜK MEZRA",
+    "BAHÇELİEVLER MAH.",
+    "KAŞLICA KÖYÜ"
+   ],
+   "eklenme": "2026-12-22"
+  },
+  {
+   "ilce": "MERKEZ",
+   "tarih": "2026-12-26",
+   "baslangic": "09:00",
+   "bitis": "16:00",
+   "baslangicIso": "2026-12-26T09:00:00+03:00",
+   "bitisIso": "2026-12-26T16:00:00+03:00",
+   "neden": "Yatırım Çalışması",
+   "bolgeler": [
+    "ŞAHİNKAYA KÖYÜ ÇELLİK MEZRA",
+    "TOHUMLU KÖYÜ TOHUMLU"
+   ],
+   "eklenme": "2026-12-22"
+  },
+  {
+   "ilce": "PALU",
+   "tarih": "2026-12-26",
+   "baslangic": "09:00",
+   "bitis": "15:30",
+   "baslangicIso": "2026-12-26T09:00:00+03:00",
+   "bitisIso": "2026-12-26T15:30:00+03:00",
+   "neden": "Yatırım Çalışması",
+   "bolgeler": [
+    "KARASALKIM KÖYÜ PINARBAŞI MEZRA"
+   ],
+   "eklenme": "2026-12-23"
+  },
+  {
+   "ilce": "PALU",
+   "tarih": "2026-12-26",
+   "baslangic": "09:00",
+   "bitis": "17:00",
+   "baslangicIso": "2026-12-26T09:00:00+03:00",
+   "bitisIso": "2026-12-26T17:00:00+03:00",
+   "neden": "İşletme Bakım Çalışması (Müteahhit)",
+   "bolgeler": [
+    "KÖKLÜCE KÖYÜ"
+   ],
+   "eklenme": "2026-12-21"
+  },
+  {
+   "ilce": "MADEN",
+   "tarih": "2026-12-26",
+   "baslangic": "09:30",
+   "bitis": "16:30",
+   "baslangicIso": "2026-12-26T09:30:00+03:00",
+   "bitisIso": "2026-12-26T16:30:00+03:00",
+   "neden": "İşletme Bakım Çalışması",
+   "bolgeler": [
+    "GEZİN KÖYÜ GÖL ÖNÜ MEVKİİ",
+    "GEZİN KÖYÜ MERKEZ MEVKİİ",
+    "ÇALKAYA KÖYÜ",
+    "ÇALKAYA KÖYÜ OSMAN ÇAYIR MEZRA",
+    "ÇALKAYA KÖYÜ ZUĞUR EVLERİ MEZRA",
+    "ÇAYIRKÖY KÖYÜ AŞAĞI MEYDANCIK MEZRA",
+    "DUTPINAR KÖYÜ",
+    "DUTPINAR KÖYÜ BAKAÇAK MEZRA",
+    "HANEVLERİ KÖYÜ",
+    "KIZILTEPE KÖYÜ İSTASYON MEZRA",
+    "NALDÖKEN KÖYÜ",
+    "NALDÖKEN KÖYÜ BAHÇE MEZRA",
+    "NALDÖKEN KÖYÜ AKBURÇ MEZRA",
+    "NALDÖKEN KÖYÜ YENİ MEZRA",
+    "NALDÖKEN KÖYÜ SARIYER MEZRA",
+    "NALDÖKEN KÖYÜ KUTUŞAĞI MEZRA",
+    "DUTPINAR KÖYÜ BAĞARASI MEZRA",
+    "KAVAK KÖYÜ",
+    "KAVAK KÖYÜ KAVAK KARA ALİ MEZRA",
+    "KAVAK KÖYÜ KAVAK KÜÇÜK BİLAL MEZRA",
+    "AKBOĞA KÖYÜ",
+    "ALTINTARLA KÖYÜ",
+    "BAHÇEDERE KÖYÜ",
+    "ÇAKIROĞLU KÖYÜ MOLLALAR MEZRA",
+    "ÇAKIROĞLU KÖYÜ TELLOLAR MEZRA",
+    "ÇAKIROĞLU KÖYÜ",
+    "DURMUŞTEPE KÖYÜ GÜVENDİK MEZRA",
+    "DURMUŞTEPE KÖYÜ SİNAN MEZRA",
+    "DURMUŞTEPE KÖYÜ KARAGÜLLE MEZRA",
+    "EĞRİKAVAK KÖYÜ",
+    "HATUNKÖY KÖYÜ",
+    "IŞIKTEPE KÖYÜ KARATAŞ MEZRA",
+    "KOÇKONAĞI KÖYÜ",
+    "IŞIKTEPE KÖYÜ",
+    "PLAJKÖY KÖYÜ",
+    "POLATKÖY KÖYÜ TEPE MEZRA",
+    "TOPALUŞAĞI KÖYÜ",
+    "YENİBAHÇE KÖYÜ",
+    "YILDIZHAN KÖYÜ",
+    "YONCAPINAR KÖYÜ ŞEHOĞLU MEZRA"
+   ],
+   "eklenme": "2026-12-22"
+  },
+  {
+   "ilce": "SİVRİCE",
+   "tarih": "2026-12-26",
+   "baslangic": "09:30",
+   "bitis": "16:30",
+   "baslangicIso": "2026-12-26T09:30:00+03:00",
+   "bitisIso": "2026-12-26T16:30:00+03:00",
+   "neden": "İşletme Bakım Çalışması",
+   "bolgeler": [
+    "ÜÇLERCE KÖYÜ",
+    "AKBUĞDAY KÖYÜ",
+    "BAŞKAYNAK KÖYÜ",
+    "ELMASUYU KÖYÜ",
+    "AKBUĞDAY KÖYÜ ELBİSTAN MEZRA",
+    "ALAATTİNKÖY KÖYÜ"
+   ],
+   "eklenme": "2026-12-22"
+  },
+  {
+   "ilce": "KOVANCILAR",
+   "tarih": "2026-12-26",
+   "baslangic": "10:00",
+   "bitis": "16:00",
+   "baslangicIso": "2026-12-26T10:00:00+03:00",
+   "bitisIso": "2026-12-26T16:00:00+03:00",
+   "neden": "Altyapı Çalışması",
+   "bolgeler": [
+    "İSMET PAŞA MAH.",
+    "YARIMCA KÖYÜ FATİH MEVKİİ",
+    "YAZIBAŞI KÖYÜ",
+    "BAĞLAR MAH."
+   ],
+   "eklenme": "2026-12-23"
+  },
+  {
+   "ilce": "BASKİL",
+   "tarih": "2026-12-27",
+   "baslangic": "08:00",
+   "bitis": "11:00",
+   "baslangicIso": "2026-12-27T08:00:00+03:00",
+   "bitisIso": "2026-12-27T11:00:00+03:00",
+   "neden": "İşletme Çalışması",
+   "bolgeler": [
+    "HACIMUSTAFAKÖY KÖYÜ YAMAÇLI MEZRA"
+   ],
+   "eklenme": "2026-12-24"
+  },
+  {
+   "ilce": "KEBAN",
+   "tarih": "2026-12-27",
+   "baslangic": "08:00",
+   "bitis": "11:00",
+   "baslangicIso": "2026-12-27T08:00:00+03:00",
+   "bitisIso": "2026-12-27T11:00:00+03:00",
+   "neden": "İşletme Çalışması",
+   "bolgeler": [
+    "ASLANKAŞI KÖYÜ İBOLAR MEZRA",
+    "ASLANKAŞI KÖYÜ ARKULU MEZRA",
+    "BÖLÜKÇALI KÖYÜ"
+   ],
+   "eklenme": "2026-12-24"
+  },
+  {
+   "ilce": "MADEN",
+   "tarih": "2026-12-27",
+   "baslangic": "08:00",
+   "bitis": "11:00",
+   "baslangicIso": "2026-12-27T08:00:00+03:00",
+   "bitisIso": "2026-12-27T11:00:00+03:00",
+   "neden": "İşletme Çalışması",
+   "bolgeler": [
+    "GEZİN KÖYÜ MERKEZ MEVKİİ"
+   ],
+   "eklenme": "2026-12-24"
+  },
+  {
+   "ilce": "MERKEZ",
+   "tarih": "2026-12-27",
+   "baslangic": "08:00",
+   "bitis": "11:00",
+   "baslangicIso": "2026-12-27T08:00:00+03:00",
+   "bitisIso": "2026-12-27T11:00:00+03:00",
+   "neden": "İşletme Çalışması",
+   "bolgeler": [
+    "DAMBÜYÜK KÖYÜ DAMBÜYÜK",
+    "ESENKENT KÖYÜ ESENKENT",
+    "FATMALI KÖYÜ FATMALI",
+    "FATMALI KÖYÜ BEŞEVLER MEZRA",
+    "HAL KÖYÜ HAL",
+    "KORUKÖY KÖYÜ KORUK",
+    "KORUKÖY KÖYÜ ORTAHAN MEZRA",
+    "MURATCIK KÖYÜ MERKEZ MEVKİİ",
+    "PİRİNÇÇİ KÖYÜ PİRİNÇCİ",
+    "POYRAZ KÖYÜ MERKEZ MEVKİİ",
+    "ALACA KÖYÜ ALACA(MERKEZ) MEVKİİ",
+    "ALPAĞUT KÖYÜ ALPAGUT(MERKEZ) MEVKİİ",
+    "ARINDIK KÖYÜ ARINDIK(MERKEZ) MEVKİİ",
+    "AVCILI KÖYÜ AVCILI(MERKEZ) MEVKİİ",
+    "BALPINAR KÖYÜ BALPINARI(MERKEZ) MEVKİİ",
+    "BALPINAR KÖYÜ KAYALAR MEZRA",
+    "BEŞİKKÖY KÖYÜ BEŞİK(MERKEZ) MEVKİİ",
+    "ÇÖTELİ KÖYÜ ÇÖTELİ(MERKEZ) MEVKİİ",
+    "HARMANTEPE KÖYÜ HARMANTEPE(MERKEZ) MEVKİİ",
+    "KALKANTEPE KÖYÜ KALKANTEPE(MERKEZ) MEVKİİ",
+    "KARAÇAVUŞ KÖYÜ KARAÇAVUŞ(MERKEZ) MEVKİİ",
+    "KAVAKPINAR KÖYÜ KAVAKPINAR(MERKEZ) MEVKİİ",
+    "KEPEKTAŞ KÖYÜ KEPEKTAŞ(MERKEZ) MEVKİİ",
+    "KOZLUK KÖYÜ KOZLUK(MERKEZ) MEVKİİ",
+    "PELTEKÖY KÖYÜ PELTEKÖY(MERKEZ) MEVKİİ",
+    "SÜNKÖY KÖYÜ MANSURŞAĞI MEZRA",
+    "SÜNKÖY KÖYÜ YUKARI BEYLERUŞAĞI MEZRA",
+    "SÜNKÖY KÖYÜ KOÇABAĞI MEZRA",
+    "SÜNKÖY KÖYÜ BEKTAŞ MEZRA",
+    "SÜNKÖY KÖYÜ AŞAĞI BEYLERUŞAĞI MEZRA",
+    "YÜREKLİ KÖYÜ MERKEZ MEVKİİ",
+    "SARIÇUBUK KÖYÜ SARIÇUBUK",
+    "SÜTLÜCE KÖYÜ",
+    "ŞABANLI KÖYÜ ŞABANLI",
+    "YAZIPINARI KÖYÜ YAZIPINARI",
+    "CİPKÖY KÖYÜ CİPKÖY(MERKEZ) MEVKİİ",
+    "HANKENDİ KÖYÜ DİLEK MEVKİİ",
+    "SİNANKÖY KÖYÜ SİNAN",
+    "SÜTLÜCE KÖYÜ DİKİLİ MEZRA",
+    "SÜTLÜCE KÖYÜ KILUŞAĞI MEZRA",
+    "SÜTLÜCE KÖYÜ YENİMAH MEZRA",
+    "YENİKONAK KÖYÜ YENİKONAK",
+    "YOLÇATI KÖYÜ YOLÇATI",
+    "BAĞLARCA KÖYÜ BAĞLARCA",
+    "ÖRENÇAY KÖYÜ ÖRENÇAY",
+    "YÜREKLİ KÖYÜ ŞAVAKLI MEVKİİ",
+    "BALIBEY KÖYÜ BALIBEY",
+    "DALLICA KÖYÜ DALLICA",
+    "AYDINLAR KÖYÜ AYDINLAR",
+    "HIDIRBABA KÖYÜ GÜRDAL MEZRA",
+    "HIDIRBABA KÖYÜ HIDIRBABA(MERKEZ) MEVKİİ",
+    "UZUNTARLA KÖYÜ UZUNTARLA(MERKEZ) MEVKİİ"
+   ],
+   "eklenme": "2026-12-24"
+  },
+  {
+   "ilce": "KARAKOÇAN",
+   "tarih": "2026-12-27",
+   "baslangic": "09:00",
+   "bitis": "15:00",
+   "baslangicIso": "2026-12-27T09:00:00+03:00",
+   "bitisIso": "2026-12-27T15:00:00+03:00",
+   "neden": "İşletme Bakım Çalışması",
+   "bolgeler": [
+    "YENİKÖY KÖYÜ",
+    "AŞAĞIOVACIK KÖYÜ"
+   ],
+   "eklenme": "2026-12-22"
+  },
+  {
+   "ilce": "KARAKOÇAN",
+   "tarih": "2026-12-27",
+   "baslangic": "09:00",
+   "bitis": "15:00",
+   "baslangicIso": "2026-12-27T09:00:00+03:00",
+   "bitisIso": "2026-12-27T15:00:00+03:00",
+   "neden": "Yatırım Çalışması",
+   "bolgeler": [
+    "YENİKÖY KÖYÜ"
+   ],
+   "eklenme": "2026-12-23"
+  },
+  {
+   "ilce": "KOVANCILAR",
+   "tarih": "2026-12-27",
+   "baslangic": "09:00",
+   "bitis": "16:00",
+   "baslangicIso": "2026-12-27T09:00:00+03:00",
+   "bitisIso": "2026-12-27T16:00:00+03:00",
+   "neden": "Yatırım Çalışması",
+   "bolgeler": [
+    "YENİDAM KÖYÜ",
+    "YUKARIKAZANLAR KÖYÜ",
+    "UYANDIK KÖYÜ",
+    "UZUNOVA KÖYÜ",
+    "UYANDIK KÖYÜ MUTLUCAN MEZRA",
+    "UYANDIK KÖYÜ DÖRTYOL MEZRA",
+    "UYANDIK KÖYÜ KUŞAKLI MEZRA",
+    "TOPAĞAÇ KÖYÜ",
+    "SOĞANLI KÖYÜ",
+    "TOPAĞAÇ KÖYÜ GÜNEŞLİ MEZRA",
+    "TAŞÖREN KÖYÜ",
+    "SOĞANLI KÖYÜ TOPRAKLI MEZRA",
+    "SOĞANLI KÖYÜ SARI ÇOBAN MEZRA",
+    "SALKIMLI KÖYÜ",
+    "KUŞÇU KÖYÜ MEZRA MEZRASI MEZRA",
+    "OSMANAĞA KÖYÜ",
+    "KUŞÇU KÖYÜ",
+    "MUSTAFAKÖY KÖYÜ",
+    "KACAR KÖYÜ",
+    "KOLLUCA KÖYÜ",
+    "HACISAM KÖYÜ",
+    "İĞDELİ KÖYÜ",
+    "HACIMEKKE KÖYÜ",
+    "GÜLÇATI KÖYÜ",
+    "ÇATAKBAŞI KÖYÜ",
+    "ŞEKERCİ KÖYÜ",
+    "ÇELEBİ KÖYÜ",
+    "EKİNBAĞI KÖYÜ",
+    "VALİ FAHRİBEY KÖYÜ",
+    "ÇAYBAĞI KÖYÜ",
+    "ÇATAKBAŞI KÖYÜ MİRMEHMET MEZRA",
+    "AŞAĞIKÖSE KÖYÜ",
+    "AVLAĞI KÖYÜ",
+    "ÇAYBAĞI KÖYÜ ALTINKUM MEZRA",
+    "TAŞÇANAK KÖYÜ",
+    "KAVAKKÖY KÖYÜ",
+    "KAVAKKÖY KÖYÜ BAHÇELİEVLER MEZRA",
+    "AKMEZRA KÖYÜ"
+   ],
+   "eklenme": "2026-12-23"
+  },
+  {
+   "ilce": "KOVANCILAR",
+   "tarih": "2026-12-27",
+   "baslangic": "09:00",
+   "bitis": "17:00",
+   "baslangicIso": "2026-12-27T09:00:00+03:00",
+   "bitisIso": "2026-12-27T17:00:00+03:00",
+   "neden": "İşletme Bakım Çalışması (Müteahhit)",
+   "bolgeler": [
+    "BAĞLAR MAH.",
+    "ÇAKIRKAŞ KÖYÜ CUMHURİYET MEVKİİ",
+    "ÇAKIRKAŞ KÖYÜ HOŞMAT MEVKİİ",
+    "ÇAKIRKAŞ KÖYÜ YOL BÜKÜ MEVKİİ",
+    "AŞAĞIMİRAHMET KÖYÜ",
+    "DEMİRCİ KÖYÜ",
+    "İSAAĞAMEZRASI KÖYÜ",
+    "KARAMAN KÖYÜ",
+    "KARASUNGUR KÖYÜ",
+    "KARASUNGUR KÖYÜ KEMAŞLI MEZRA",
+    "SARIBUĞDAY KÖYÜ",
+    "ŞENOVA KÖYÜ",
+    "YUKARIMİRAHMET KÖYÜ"
+   ],
+   "eklenme": "2026-12-21"
+  },
+  {
+   "ilce": "MADEN",
+   "tarih": "2026-12-27",
+   "baslangic": "09:00",
+   "bitis": "16:30",
+   "baslangicIso": "2026-12-27T09:00:00+03:00",
+   "bitisIso": "2026-12-27T16:30:00+03:00",
+   "neden": "Yatırım Çalışması",
+   "bolgeler": [
+    "CUMHURİYETÇİ KÖYÜ HARABA MEZRA",
+    "KARTALDERE KÖYÜ",
+    "KUMYAZI KÖYÜ TUZLUCA MEZRA",
+    "KÜÇÜKOVA KÖYÜ",
+    "GEZİN KÖYÜ MERKEZ MEVKİİ",
+    "CUMHURİYETÇİ KÖYÜ KİRAZLI MEZRA",
+    "ÖRTÜLÜ KÖYÜ DERE MEZRA",
+    "TEPECİK KÖYÜ",
+    "YEŞİLOVA KÖYÜ",
+    "ÖRTÜLÜ KÖYÜ"
+   ],
+   "eklenme": "2026-12-24"
+  },
+  {
+   "ilce": "MERKEZ",
+   "tarih": "2026-12-27",
+   "baslangic": "09:00",
+   "bitis": "16:00",
+   "baslangicIso": "2026-12-27T09:00:00+03:00",
+   "bitisIso": "2026-12-27T16:00:00+03:00",
+   "neden": "Yatırım Çalışması",
+   "bolgeler": [
+    "ŞAHİNKAYA KÖYÜ ÇELLİK MEZRA",
+    "UZUNTARLA KÖYÜ UZUNTARLA(MERKEZ) MEVKİİ",
+    "TOHUMLU KÖYÜ TOHUMLU"
+   ],
+   "eklenme": "2026-12-22"
+  },
+  {
+   "ilce": "MERKEZ",
+   "tarih": "2026-12-27",
+   "baslangic": "09:00",
+   "bitis": "13:00",
+   "baslangicIso": "2026-12-27T09:00:00+03:00",
+   "bitisIso": "2026-12-27T13:00:00+03:00",
+   "neden": "Yatırım Çalışması",
+   "bolgeler": [
+    "ŞAHİNKAYA KÖYÜ ALLAHUEKBER MEZRA"
+   ],
+   "eklenme": "2026-12-22"
+  },
+  {
+   "ilce": "MERKEZ",
+   "tarih": "2026-12-27",
+   "baslangic": "09:00",
+   "bitis": "16:00",
+   "baslangicIso": "2026-12-27T09:00:00+03:00",
+   "bitisIso": "2026-12-27T16:00:00+03:00",
+   "neden": "Altyapı Çalışması",
+   "bolgeler": [
+    "ALTINKUŞAK KÖYÜ",
+    "ALACA KÖYÜ ALACA(MERKEZ) MEVKİİ",
+    "SALKAYA KÖYÜ SALKAYA",
+    "ALATARLA KÖYÜ ALATARLA",
+    "ALTINKUŞAK KÖYÜ ÜÇTEPE MEZRA",
+    "ÇATALHARMAN KÖYÜ ÇATALHARMAN",
+    "KÖRPE KÖYÜ KÖRPE"
+   ],
+   "eklenme": "2026-12-21"
+  },
+  {
+   "ilce": "PALU",
+   "tarih": "2026-12-27",
+   "baslangic": "09:00",
+   "bitis": "17:00",
+   "baslangicIso": "2026-12-27T09:00:00+03:00",
+   "bitisIso": "2026-12-27T17:00:00+03:00",
+   "neden": "İşletme Bakım Çalışması (Müteahhit)",
+   "bolgeler": [
+    "KÖKLÜCE KÖYÜ"
+   ],
+   "eklenme": "2026-12-21"
+  },
+  {
+   "ilce": "MERKEZ",
+   "tarih": "2026-12-27",
+   "baslangic": "11:00",
+   "bitis": "15:00",
+   "baslangicIso": "2026-12-27T11:00:00+03:00",
+   "bitisIso": "2026-12-27T15:00:00+03:00",
+   "neden": "Altyapı Çalışması",
+   "bolgeler": [
+    "KARŞIYAKA MAH."
+   ],
+   "eklenme": "2026-12-23"
+  },
+  {
+   "ilce": "KARAKOÇAN",
+   "tarih": "2026-12-28",
+   "baslangic": "01:00",
+   "bitis": "02:00",
+   "baslangicIso": "2026-12-28T01:00:00+03:00",
+   "bitisIso": "2026-12-28T02:00:00+03:00",
+   "neden": "İşletme Çalışması",
+   "bolgeler": [
+    "KIRKPINAR MAH."
+   ],
+   "eklenme": "2026-12-22"
+  },
+  {
+   "ilce": "MERKEZ",
+   "tarih": "2026-12-28",
+   "baslangic": "01:00",
+   "bitis": "04:00",
+   "baslangicIso": "2026-12-28T01:00:00+03:00",
+   "bitisIso": "2026-12-28T04:00:00+03:00",
+   "neden": "İşletme Çalışması",
+   "bolgeler": [
+    "ÜNİVERSİTE MAH.",
+    "ÇAYDAÇIRA MAH.",
+    "ATAŞEHİR MAH.",
+    "SÜRSÜRÜ MAH.",
+    "OLGUNLAR MAH.",
+    "CUMHURİYET MAH."
+   ],
+   "eklenme": "2026-12-24"
+  },
+  {
+   "ilce": "KARAKOÇAN",
+   "tarih": "2026-12-28",
+   "baslangic": "09:00",
+   "bitis": "14:00",
+   "baslangicIso": "2026-12-28T09:00:00+03:00",
+   "bitisIso": "2026-12-28T14:00:00+03:00",
+   "neden": "Yatırım Çalışması",
+   "bolgeler": [
+    "YENİKÖY KÖYÜ",
+    "SARİHAN KÖYÜ",
+    "YENİCE KÖYÜ",
+    "BAHÇECİK KÖYÜ",
+    "BULGURCUK KÖYÜ",
+    "GÖLYAYLASI MAH.",
+    "SUBAŞI MAH.",
+    "ALTINOLUK KÖYÜ"
+   ],
+   "eklenme": "2026-12-25"
+  },
+  {
+   "ilce": "MADEN",
+   "tarih": "2026-12-28",
+   "baslangic": "09:00",
+   "bitis": "16:30",
+   "baslangicIso": "2026-12-28T09:00:00+03:00",
+   "bitisIso": "2026-12-28T16:30:00+03:00",
+   "neden": "Yatırım Çalışması",
+   "bolgeler": [
+    "KÜÇÜKOVA KÖYÜ",
+    "YEŞİLOVA KÖYÜ",
+    "GEZİN KÖYÜ MERKEZ MEVKİİ"
+   ],
+   "eklenme": "2026-12-24"
+  },
+  {
+   "ilce": "MERKEZ",
+   "tarih": "2026-12-28",
+   "baslangic": "09:00",
+   "bitis": "13:00",
+   "baslangicIso": "2026-12-28T09:00:00+03:00",
+   "bitisIso": "2026-12-28T13:00:00+03:00",
+   "neden": "İşletme Çalışması",
+   "bolgeler": [
+    "UZUNTARLA KÖYÜ UZUNTARLA(MERKEZ) MEVKİİ",
+    "HANKENDİ KÖYÜ DİLEK MEVKİİ",
+    "SİNANKÖY KÖYÜ SİNAN",
+    "SARIÇUBUK KÖYÜ SARIÇUBUK",
+    "POYRAZ KÖYÜ MERKEZ MEVKİİ",
+    "AVCILI KÖYÜ AVCILI(MERKEZ) MEVKİİ",
+    "CİPKÖY KÖYÜ CİPKÖY(MERKEZ) MEVKİİ",
+    "PELTEKÖY KÖYÜ PELTEKÖY(MERKEZ) MEVKİİ",
+    "SÜTLÜCE KÖYÜ DİKİLİ MEZRA",
+    "SÜTLÜCE KÖYÜ KILUŞAĞI MEZRA",
+    "SÜTLÜCE KÖYÜ YENİMAH MEZRA",
+    "SÜTLÜCE KÖYÜ",
+    "ŞABANLI KÖYÜ ŞABANLI",
+    "YAZIPINARI KÖYÜ YAZIPINARI",
+    "YENİKONAK KÖYÜ YENİKONAK",
+    "YOLÇATI KÖYÜ YOLÇATI"
+   ],
+   "eklenme": "2026-12-25"
+  },
+  {
+   "ilce": "MERKEZ",
+   "tarih": "2026-12-28",
+   "baslangic": "09:00",
+   "bitis": "16:00",
+   "baslangicIso": "2026-12-28T09:00:00+03:00",
+   "bitisIso": "2026-12-28T16:00:00+03:00",
+   "neden": "Yatırım Çalışması",
+   "bolgeler": [
+    "UZUNTARLA KÖYÜ UZUNTARLA(MERKEZ) MEVKİİ"
+   ],
+   "eklenme": "2026-12-24"
+  },
+  {
+   "ilce": "MERKEZ",
+   "tarih": "2026-12-28",
+   "baslangic": "09:00",
+   "bitis": "16:00",
+   "baslangicIso": "2026-12-28T09:00:00+03:00",
+   "bitisIso": "2026-12-28T16:00:00+03:00",
+   "neden": "Altyapı Çalışması",
+   "bolgeler": [
+    "ÇATAL ÇEŞME MAH."
+   ],
+   "eklenme": "2026-12-25"
+  },
+  {
+   "ilce": "MADEN",
+   "tarih": "2026-12-28",
+   "baslangic": "09:30",
+   "bitis": "16:30",
+   "baslangicIso": "2026-12-28T09:30:00+03:00",
+   "bitisIso": "2026-12-28T16:30:00+03:00",
+   "neden": "Yatırım Çalışması",
+   "bolgeler": [
+    "GEZİN KÖYÜ GÖL ÖNÜ MEVKİİ",
+    "GEZİN KÖYÜ MERKEZ MEVKİİ"
+   ],
+   "eklenme": "2026-12-25"
+  },
+  {
+   "ilce": "MERKEZ",
+   "tarih": "2026-12-28",
+   "baslangic": "09:30",
+   "bitis": "16:30",
+   "baslangicIso": "2026-12-28T09:30:00+03:00",
+   "bitisIso": "2026-12-28T16:30:00+03:00",
+   "neden": "Yatırım Çalışması",
+   "bolgeler": [
+    "GÖLARDI KÖYÜ SEVSAK"
+   ],
+   "eklenme": "2026-12-25"
+  },
+  {
+   "ilce": "KOVANCILAR",
+   "tarih": "2026-12-28",
+   "baslangic": "11:00",
+   "bitis": "13:00",
+   "baslangicIso": "2026-12-28T11:00:00+03:00",
+   "bitisIso": "2026-12-28T13:00:00+03:00",
+   "neden": "Altyapı Çalışması",
+   "bolgeler": [
+    "HACISAM KÖYÜ",
+    "MURATBAĞI KÖYÜ",
+    "KAVAKKÖY KÖYÜ",
+    "YARIMCA KÖYÜ FATİH MEVKİİ",
+    "KAVAKKÖY KÖYÜ BAHÇELİEVLER MEZRA",
+    "YARIMCA KÖYÜ ESEN TEPE MEVKİİ",
+    "YARIMCA KÖYÜ BAHÇELİEVLER MEVKİİ"
+   ],
+   "eklenme": "2026-12-23"
+  },
+  {
+   "ilce": "MERKEZ",
+   "tarih": "2026-12-29",
+   "baslangic": "01:00",
+   "bitis": "04:00",
+   "baslangicIso": "2026-12-29T01:00:00+03:00",
+   "bitisIso": "2026-12-29T04:00:00+03:00",
+   "neden": "İşletme Çalışması",
+   "bolgeler": [
+    "CUMHURİYET MAH.",
+    "ÜNİVERSİTE MAH.",
+    "ÇAYDAÇIRA MAH.",
+    "OLGUNLAR MAH.",
+    "SÜRSÜRÜ MAH.",
+    "ATAŞEHİR MAH."
+   ],
+   "eklenme": "2026-12-24"
+  },
+  {
+   "ilce": "KOVANCILAR",
+   "tarih": "2026-12-29",
+   "baslangic": "09:00",
+   "bitis": "16:30",
+   "baslangicIso": "2026-12-29T09:00:00+03:00",
+   "bitisIso": "2026-12-29T16:30:00+03:00",
+   "neden": "Yatırım Çalışması",
+   "bolgeler": [
+    "GÖÇMEZLER KÖYÜ",
+    "AŞAĞIDEMİRCİ KÖYÜ",
+    "İSAAĞAMEZRASI KÖYÜ",
+    "KAYALIK KÖYÜ",
+    "OKÇULAR KÖYÜ",
+    "YILBAŞI KÖYÜ",
+    "YONCALIBAYIR KÖYÜ",
+    "YUKARIDEMİRLİ KÖYÜ",
+    "OSMANAĞA KÖYÜ",
+    "SALKIMLI KÖYÜ",
+    "SOĞANLI KÖYÜ",
+    "SOĞANLI KÖYÜ TOPRAKLI MEZRA",
+    "SOĞANLI KÖYÜ SARI ÇOBAN MEZRA",
+    "TAŞÖREN KÖYÜ",
+    "TOPAĞAÇ KÖYÜ GÜNEŞLİ MEZRA",
+    "TOPAĞAÇ KÖYÜ",
+    "UYANDIK KÖYÜ KUŞAKLI MEZRA",
+    "UYANDIK KÖYÜ DÖRTYOL MEZRA",
+    "UYANDIK KÖYÜ MUTLUCAN MEZRA",
+    "UYANDIK KÖYÜ",
+    "UZUNOVA KÖYÜ",
+    "YENİDAM KÖYÜ",
+    "YUKARIKAZANLAR KÖYÜ",
+    "AKMEZRA KÖYÜ",
+    "KAVAKKÖY KÖYÜ BAHÇELİEVLER MEZRA",
+    "KAVAKKÖY KÖYÜ",
+    "TAŞÇANAK KÖYÜ",
+    "ÇAYBAĞI KÖYÜ ALTINKUM MEZRA",
+    "ÇAYBAĞI KÖYÜ",
+    "AŞAĞIKÖSE KÖYÜ",
+    "AVLAĞI KÖYÜ",
+    "ÇATAKBAŞI KÖYÜ MİRMEHMET MEZRA",
+    "ÇATAKBAŞI KÖYÜ",
+    "ÇELEBİ KÖYÜ",
+    "EKİNBAĞI KÖYÜ",
+    "VALİ FAHRİBEY KÖYÜ",
+    "ŞEKERCİ KÖYÜ",
+    "GÜLÇATI KÖYÜ",
+    "HACIMEKKE KÖYÜ",
+    "HACISAM KÖYÜ",
+    "İĞDELİ KÖYÜ",
+    "KACAR KÖYÜ",
+    "KOLLUCA KÖYÜ",
+    "KUŞÇU KÖYÜ MEZRA MEZRASI MEZRA",
+    "KUŞÇU KÖYÜ",
+    "MUSTAFAKÖY KÖYÜ"
+   ],
+   "eklenme": "2026-12-25"
+  },
+  {
+   "ilce": "KOVANCILAR",
+   "tarih": "2026-12-29",
+   "baslangic": "09:00",
+   "bitis": "16:30",
+   "baslangicIso": "2026-12-29T09:00:00+03:00",
+   "bitisIso": "2026-12-29T16:30:00+03:00",
+   "neden": "İşletme Bakım Çalışması (Müteahhit)",
+   "bolgeler": [
+    "BAĞLAR MAH.",
+    "ÇAKIRKAŞ KÖYÜ CUMHURİYET MEVKİİ",
+    "ÇAKIRKAŞ KÖYÜ HOŞMAT MEVKİİ",
+    "ÇAKIRKAŞ KÖYÜ YOL BÜKÜ MEVKİİ",
+    "AŞAĞIMİRAHMET KÖYÜ",
+    "DEMİRCİ KÖYÜ",
+    "İSAAĞAMEZRASI KÖYÜ",
+    "KARAMAN KÖYÜ",
+    "KARASUNGUR KÖYÜ",
+    "KARASUNGUR KÖYÜ KEMAŞLI MEZRA",
+    "SARIBUĞDAY KÖYÜ",
+    "ŞENOVA KÖYÜ",
+    "YUKARIMİRAHMET KÖYÜ"
+   ],
+   "eklenme": "2026-12-24"
+  },
+  {
+   "ilce": "MADEN",
+   "tarih": "2026-12-29",
+   "baslangic": "09:00",
+   "bitis": "16:30",
+   "baslangicIso": "2026-12-29T09:00:00+03:00",
+   "bitisIso": "2026-12-29T16:30:00+03:00",
+   "neden": "Yatırım Çalışması",
+   "bolgeler": [
+    "GEZİN KÖYÜ GÖL ÖNÜ MEVKİİ",
+    "GEZİN KÖYÜ MERKEZ MEVKİİ"
+   ],
+   "eklenme": "2026-12-25"
+  },
+  {
+   "ilce": "MERKEZ",
+   "tarih": "2026-12-29",
+   "baslangic": "09:00",
+   "bitis": "16:00",
+   "baslangicIso": "2026-12-29T09:00:00+03:00",
+   "bitisIso": "2026-12-29T16:00:00+03:00",
+   "neden": "İşletme Bakım Çalışması (Müteahhit)",
+   "bolgeler": [
+    "AYDINCIK KÖYÜ AYDINCIK",
+    "AYDINCIK KÖYÜ TANRIVERMİŞ MEZRA",
+    "AYDINCIK KÖYÜ ÇAKIL MEZRA",
+    "SALKAYA KÖYÜ SALKAYA"
+   ],
+   "eklenme": "2026-12-22"
+  },
+  {
+   "ilce": "MERKEZ",
+   "tarih": "2026-12-29",
+   "baslangic": "09:00",
+   "bitis": "16:00",
+   "baslangicIso": "2026-12-29T09:00:00+03:00",
+   "bitisIso": "2026-12-29T16:00:00+03:00",
+   "neden": "Yatırım Çalışması",
+   "bolgeler": [
+    "UZUNTARLA KÖYÜ UZUNTARLA(MERKEZ) MEVKİİ"
+   ],
+   "eklenme": "2026-12-24"
+  },
+  {
+   "ilce": "MERKEZ",
+   "tarih": "2026-12-29",
+   "baslangic": "09:00",
+   "bitis": "16:30",
+   "baslangicIso": "2026-12-29T09:00:00+03:00",
+   "bitisIso": "2026-12-29T16:30:00+03:00",
+   "neden": "Yatırım Çalışması",
+   "bolgeler": [
+    "GÖLARDI KÖYÜ SEVSAK"
+   ],
+   "eklenme": "2026-12-25"
+  },
+  {
+   "ilce": "PALU",
+   "tarih": "2026-12-29",
+   "baslangic": "09:00",
+   "bitis": "16:30",
+   "baslangicIso": "2026-12-29T09:00:00+03:00",
+   "bitisIso": "2026-12-29T16:30:00+03:00",
+   "neden": "İşletme Bakım Çalışması (Müteahhit)",
+   "bolgeler": [
+    "KÖKLÜCE KÖYÜ"
+   ],
+   "eklenme": "2026-12-24"
+  },
+  {
+   "ilce": "MADEN",
+   "tarih": "2026-12-29",
+   "baslangic": "09:30",
+   "bitis": "16:30",
+   "baslangicIso": "2026-12-29T09:30:00+03:00",
+   "bitisIso": "2026-12-29T16:30:00+03:00",
+   "neden": "Yatırım Çalışması",
+   "bolgeler": [
+    "BAHÇELİEVLER MAH.",
+    "KAŞLICA KÖYÜ",
+    "KAŞLICA KÖYÜ BÜK MEZRA",
+    "KAŞLICA KÖYÜ GÜNBAĞI MEZRA"
+   ],
+   "eklenme": "2026-12-25"
+  },
+  {
+   "ilce": "ARICAK",
+   "tarih": "2026-12-29",
+   "baslangic": "10:00",
+   "bitis": "12:00",
+   "baslangicIso": "2026-12-29T10:00:00+03:00",
+   "bitisIso": "2026-12-29T12:00:00+03:00",
+   "neden": "Altyapı Çalışması",
+   "bolgeler": [
+    "HALİL YAVUZ MAH."
+   ],
+   "eklenme": "2026-12-25"
+  },
+  {
+   "ilce": "KARAKOÇAN",
+   "tarih": "2026-12-30",
+   "baslangic": "09:00",
+   "bitis": "15:00",
+   "baslangicIso": "2026-12-30T09:00:00+03:00",
+   "bitisIso": "2026-12-30T15:00:00+03:00",
+   "neden": "Altyapı Çalışması",
+   "bolgeler": [
+    "BAŞYURT KÖYÜ",
+    "AKYOKUŞ KÖYÜ",
+    "CUMHURİYET KÖYÜ",
+    "YÜZEV KÖYÜ"
+   ],
+   "eklenme": "2026-12-25"
+  },
+  {
+   "ilce": "KOVANCILAR",
+   "tarih": "2026-12-30",
+   "baslangic": "09:00",
+   "bitis": "16:30",
+   "baslangicIso": "2026-12-30T09:00:00+03:00",
+   "bitisIso": "2026-12-30T16:30:00+03:00",
+   "neden": "İşletme Bakım Çalışması (Müteahhit)",
+   "bolgeler": [
+    "BAĞLAR MAH.",
+    "ÇAKIRKAŞ KÖYÜ CUMHURİYET MEVKİİ",
+    "ÇAKIRKAŞ KÖYÜ HOŞMAT MEVKİİ",
+    "ÇAKIRKAŞ KÖYÜ YOL BÜKÜ MEVKİİ",
+    "AŞAĞIMİRAHMET KÖYÜ",
+    "DEMİRCİ KÖYÜ",
+    "İSAAĞAMEZRASI KÖYÜ",
+    "KARAMAN KÖYÜ",
+    "KARASUNGUR KÖYÜ",
+    "KARASUNGUR KÖYÜ KEMAŞLI MEZRA",
+    "SARIBUĞDAY KÖYÜ",
+    "ŞENOVA KÖYÜ",
+    "YUKARIMİRAHMET KÖYÜ"
+   ],
+   "eklenme": "2026-12-24"
+  },
+  {
+   "ilce": "MERKEZ",
+   "tarih": "2026-12-30",
+   "baslangic": "09:00",
+   "bitis": "16:00",
+   "baslangicIso": "2026-12-30T09:00:00+03:00",
+   "bitisIso": "2026-12-30T16:00:00+03:00",
+   "neden": "İşletme Bakım Çalışması (Müteahhit)",
+   "bolgeler": [
+    "AYDINCIK KÖYÜ AYDINCIK",
+    "AYDINCIK KÖYÜ TANRIVERMİŞ MEZRA",
+    "AYDINCIK KÖYÜ ÇAKIL MEZRA",
+    "SALKAYA KÖYÜ SALKAYA"
+   ],
+   "eklenme": "2026-12-22"
+  },
+  {
+   "ilce": "MERKEZ",
+   "tarih": "2026-12-30",
+   "baslangic": "09:00",
+   "bitis": "16:00",
+   "baslangicIso": "2026-12-30T09:00:00+03:00",
+   "bitisIso": "2026-12-30T16:00:00+03:00",
+   "neden": "Yatırım Çalışması",
+   "bolgeler": [
+    "AŞAĞIDEMİRTAŞ KÖYÜ KESİKKÖPRÜ MEZRA",
+    "TOHUMLU KÖYÜ TOHUMLU",
+    "HANKENDİ KÖYÜ YEŞİLKENT MEVKİİ"
+   ],
+   "eklenme": "2026-12-23"
+  },
+  {
+   "ilce": "PALU",
+   "tarih": "2026-12-30",
+   "baslangic": "09:00",
+   "bitis": "16:30",
+   "baslangicIso": "2026-12-30T09:00:00+03:00",
+   "bitisIso": "2026-12-30T16:30:00+03:00",
+   "neden": "İşletme Bakım Çalışması (Müteahhit)",
+   "bolgeler": [
+    "KÖKLÜCE KÖYÜ"
+   ],
+   "eklenme": "2026-12-24"
+  },
+  {
+   "ilce": "KARAKOÇAN",
+   "tarih": "2026-12-30",
+   "baslangic": "09:30",
+   "bitis": "14:00",
+   "baslangicIso": "2026-12-30T09:30:00+03:00",
+   "bitisIso": "2026-12-30T14:00:00+03:00",
+   "neden": "İşletme Bakım Çalışması (Ekip)",
+   "bolgeler": [
+    "BEYDERE KÖYÜ",
+    "ÇALIKAYA KÖYÜ",
+    "AKARBAŞI KÖYÜ",
+    "ÇATALYOL KÖYÜ",
+    "ÇAVUŞYOLU KÖYÜ",
+    "DOĞANOĞLU KÖYÜ",
+    "GÜNDEĞDİ KÖYÜ",
+    "KARAKOÇAN KÖYÜ",
+    "KAVAKDERE KÖYÜ",
+    "KAVAKDERE KÖYÜ DÜĞÜNLÜ MEZRA",
+    "KIZILPINAR KÖYÜ",
+    "KIZILPINAR KÖYÜ İNCELER MEZRA",
+    "KIZILPINAR KÖYÜ TATLICA MEZRA",
+    "KOÇYİĞİTLER KÖYÜ",
+    "OKÇULAR KÖYÜ ABDALAN MEZRA",
+    "OKÇULAR KÖYÜ",
+    "YALINTAŞ KÖYÜ",
+    "OKÇULAR KÖYÜ GÜLHÜSEYİN MEZRA",
+    "YENİKAYA KÖYÜ",
+    "YÜCEKONAK KÖYÜ",
+    "ÇAN KÖYÜ",
+    "AKPINAR KÖYÜ",
+    "ALABAL KÖYÜ",
+    "ALABAL KÖYÜ DEĞİRMENDERE MEZRA",
+    "BAZLAMA KÖYÜ",
+    "ÇELEBİ KÖYÜ",
+    "ÇİTAK KÖYÜ",
+    "DEMİRTAŞ KÖYÜ",
+    "DUMLUYAZI KÖYÜ TURAN MEZRA",
+    "DUMLUYAZI KÖYÜ",
+    "GÜMÜŞAKAR KÖYÜ",
+    "HAMURKESEN KÖYÜ",
+    "KARAÇAN KÖYÜ",
+    "KAVALCIK KÖYÜ",
+    "KEKLİKKÖY KÖYÜ",
+    "KOCADAYI KÖYÜ",
+    "KORUDİBİ KÖYÜ KUCAK MEZRA",
+    "KORUDİBİ KÖYÜ",
+    "KUŞBAYIRI KÖYÜ",
+    "ÖZLÜCE KÖYÜ",
+    "PİLAVTEPE KÖYÜ",
+    "SARIBAŞAK KÖYÜ",
+    "SARİHAN KÖYÜ",
+    "YEŞİLBELEN KÖYÜ"
+   ],
+   "eklenme": "2026-12-25"
+  },
+  {
+   "ilce": "MERKEZ",
+   "tarih": "2026-12-31",
+   "baslangic": "09:00",
+   "bitis": "16:00",
+   "baslangicIso": "2026-12-31T09:00:00+03:00",
+   "bitisIso": "2026-12-31T16:00:00+03:00",
+   "neden": "Yatırım Çalışması",
+   "bolgeler": [
+    "AYDINCIK KÖYÜ TANRIVERMİŞ MEZRA",
+    "AYDINCIK KÖYÜ ÇAKIL MEZRA",
+    "SALKAYA KÖYÜ SALKAYA",
+    "AYDINCIK KÖYÜ AYDINCIK"
+   ],
+   "eklenme": "2026-12-22"
+  },
+  {
+   "ilce": "MERKEZ",
+   "tarih": "2026-12-31",
+   "baslangic": "09:00",
+   "bitis": "16:00",
+   "baslangicIso": "2026-12-31T09:00:00+03:00",
+   "bitisIso": "2026-12-31T16:00:00+03:00",
+   "neden": "İşletme Bakım Çalışması",
+   "bolgeler": [
+    "YOLÇATI KÖYÜ YOLÇATI",
+    "SARILI KÖYÜ SARILI",
+    "KELMAHMUT KÖYÜ GÜLMAHMUT",
+    "GÖLKÖY KÖYÜ CUMHURİYET MEZRA",
+    "BADEMPINARI KÖYÜ BADEMPINARI",
+    "DURUPINAR KÖYÜ DURUPINAR",
+    "GÖKÇE KÖYÜ GÖKÇE",
+    "GÖKÇE KÖYÜ YENİKONUTLAR MEZRA",
+    "GÖKÇE KÖYÜ YILDIZ MEZRA",
+    "GÖLKÖY KÖYÜ GÖLKÖY"
+   ],
+   "eklenme": "2026-12-25"
+  },
+  {
+   "ilce": "MERKEZ",
+   "tarih": "2026-12-31",
+   "baslangic": "09:00",
+   "bitis": "16:00",
+   "baslangicIso": "2026-12-31T09:00:00+03:00",
+   "bitisIso": "2026-12-31T16:00:00+03:00",
+   "neden": "İşletme Çalışması",
+   "bolgeler": [
+    "GÖLKÖY KÖYÜ GÖLKÖY"
+   ],
+   "eklenme": "2026-12-25"
+  },
+  {
+   "ilce": "MERKEZ",
+   "tarih": "2027-01-09",
+   "baslangic": "09:00",
+   "bitis": "13:00",
+   "baslangicIso": "2027-01-09T09:00:00+03:00",
+   "bitisIso": "2027-01-09T13:00:00+03:00",
+   "neden": "Altyapı Çalışması",
+   "bolgeler": [
+    "SUGÖZÜ MAH.",
+    "ULU KENT MAH."
+   ],
+   "eklenme": "2026-12-23"
+  }
+ ]
+}

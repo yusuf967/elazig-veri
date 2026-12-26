@@ -1,0 +1,121 @@
+{
+ "guncelleme": "2026-12-26T11:15:53.091Z",
+ "betikler": {
+  "eczane": {
+   "sonBasari": "2026-12-25T20:32:56.190Z",
+   "ogeSayisi": 9,
+   "sonHata": {
+    "zaman": "2026-12-26T01:05:19.525Z",
+    "mesaj": "eczane: tüm kaynaklar başarısız -> A (Elazığ Eczacı Odası): fetch failed | B (eczaneler.gen.tr): HTTP 403 https://www.eczaneler.gen.tr/iframe.php?lokasyon=23 | B2 (Elazığ Belediyesi): HTTP 403 https://www.elazig.bel.tr/nobetci-eczaneler/"
+   },
+   "sureMs": 23509,
+   "plan": "A",
+   "kaynak": "Elazığ Eczacı Odası"
+  },
+  "elektrik-kesintileri": {
+   "sonBasari": "2026-12-26T10:15:07.484Z",
+   "ogeSayisi": 53,
+   "sonHata": null,
+   "sureMs": 2733,
+   "plan": "A",
+   "kaynak": "Fırat EDAŞ"
+  },
+  "su-kesintileri": {
+   "sonBasari": "2026-11-27T21:41:51.559Z",
+   "ogeSayisi": 0,
+   "sonHata": {
+    "zaman": "2026-12-26T06:47:54.812Z",
+    "mesaj": "su-kesintileri: tüm kaynaklar başarısız -> A (Elazığ Belediyesi haber ve duyuruları (anahtar kelime süzgeci)): belediye sayfalarına ulaşılamadı"
+   },
+   "sureMs": 1505,
+   "plan": "A",
+   "kaynak": "Elazığ Belediyesi haber ve duyuruları (anahtar kelime süzgeci)"
+  },
+  "vefat": {
+   "sonBasari": "2026-11-27T21:41:29.871Z",
+   "ogeSayisi": 24,
+   "sonHata": {
+    "zaman": "2026-12-26T06:47:36.650Z",
+    "mesaj": "vefat: tüm kaynaklar başarısız -> A (Elazığ Belediyesi): HTTP 403 https://www.elazig.bel.tr/vefat-edenler/"
+   },
+   "sureMs": 306,
+   "plan": "A",
+   "kaynak": "Elazığ Belediyesi"
+  },
+  "is-ilanlari": {
+   "sonBasari": "2026-12-26T06:47:51.304Z",
+   "ogeSayisi": 45,
+   "sonHata": null,
+   "sureMs": 13654,
+   "plan": "A",
+   "kaynak": "İŞKUR e-Şube"
+  },
+  "yemekhane": {
+   "sonHata": null,
+   "sureMs": 1603,
+   "sonBasari": "2026-12-26T06:47:57.415Z",
+   "ogeSayisi": 4,
+   "plan": "A",
+   "kaynak": "Fırat Üniversitesi SKS (Yemek Menüsü)"
+  },
+  "etkinlikler": {
+   "sonBasari": "2026-11-27T21:41:48.270Z",
+   "ogeSayisi": 27,
+   "sonHata": {
+    "zaman": "2026-12-26T06:47:52.306Z",
+    "mesaj": "etkinlikler: tüm kaynaklar başarısız -> A (Elazığ Belediyesi): www.elazig.bel.tr bu çalıştırmada 403/429 verdi, tekrar istek atılmıyor"
+   },
+   "sureMs": 2,
+   "plan": "A",
+   "kaynak": "Elazığ Belediyesi"
+  },
+  "deprem": {
+   "sonBasari": "2026-12-26T11:15:44.186Z",
+   "ogeSayisi": 115,
+   "sonHata": null,
+   "sureMs": 3852,
+   "plan": "A",
+   "kaynak": "AFAD Deprem Dairesi"
+  },
+  "piyasa": {
+   "sonBasari": "2026-12-26T11:15:48.195Z",
+   "ogeSayisi": 18,
+   "sonHata": null,
+   "sureMs": 3009,
+   "plan": "A",
+   "kaynak": "Truncgil Finans"
+  },
+  "hava": {
+   "sonBasari": "2026-12-26T11:15:53.091Z",
+   "ogeSayisi": 24,
+   "sonHata": null,
+   "sureMs": 1221,
+   "plan": "A",
+   "kaynak": "MET Norway"
+  },
+  "elazigspor": {
+   "sonBasari": "2026-12-26T10:31:43.665Z",
+   "ogeSayisi": 27,
+   "plan": "A",
+   "kaynak": "TFF",
+   "sonHata": null,
+   "sureMs": 16152
+  },
+  "piyasa-gecmis": {
+   "sonBasari": "2026-12-26T11:15:50.870Z",
+   "ogeSayisi": 12,
+   "plan": "A",
+   "kaynak": "Piyasa ölçümü (30 dk); döviz geçmişi ECB referans kuru",
+   "sonHata": null,
+   "sureMs": 1675
+  },
+  "namaz": {
+   "sonBasari": "2026-12-26T10:31:48.605Z",
+   "ogeSayisi": 372,
+   "plan": "A",
+   "kaynak": "Diyanet İşleri Başkanlığı",
+   "sonHata": null,
+   "sureMs": 3938
+  }
+ }
+}

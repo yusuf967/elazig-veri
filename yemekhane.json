@@ -1,0 +1,166 @@
+{
+ "guncelleme": "2026-12-26T06:47:57.414Z",
+ "durum": "guncel",
+ "plan": "A",
+ "kaynak": "Fırat Üniversitesi SKS (Yemek Menüsü)",
+ "kaynakUrl": "https://unievi.firat.edu.tr/tr",
+ "sonBasari": "2026-12-26T06:47:57.414Z",
+ "ogeler": [
+  {
+   "tarih": "2026-12-28",
+   "gun": "Pazartesi",
+   "yemekler": [
+    {
+     "tur": "Ana Yemek",
+     "ad": "Et Kavurma",
+     "kalori": 339,
+     "protein": 19.6,
+     "karbonhidrat": 21.7,
+     "yag": 16.3
+    },
+    {
+     "tur": "Yardımcı Yemek",
+     "ad": "Pirinç Pilavı",
+     "kalori": 326,
+     "protein": 4.1,
+     "karbonhidrat": 49.1,
+     "yag": 12.6
+    },
+    {
+     "tur": "Eşlikçi",
+     "ad": "Toyga Çorba",
+     "kalori": 115,
+     "protein": 3.3,
+     "karbonhidrat": 12.4,
+     "yag": 5.8
+    },
+    {
+     "tur": "Tamamlayıcı",
+     "ad": "Tulumba",
+     "kalori": 430,
+     "protein": 6.5,
+     "karbonhidrat": 70.2,
+     "yag": 13.7
+    }
+   ],
+   "toplamKalori": 1210
+  },
+  {
+   "tarih": "2026-12-29",
+   "gun": "Salı",
+   "yemekler": [
+    {
+     "tur": "Ana Yemek",
+     "ad": "Etli Patates",
+     "kalori": 250,
+     "protein": 10.1,
+     "karbonhidrat": 26.5,
+     "yag": 11.5
+    },
+    {
+     "tur": "Yardımcı Yemek",
+     "ad": "Bulgur Pilavı",
+     "kalori": 291,
+     "protein": 6.5,
+     "karbonhidrat": 37.2,
+     "yag": 12.9
+    },
+    {
+     "tur": "Eşlikçi",
+     "ad": "Turşu",
+     "kalori": 22,
+     "protein": 1.3,
+     "karbonhidrat": 2,
+     "yag": 1
+    },
+    {
+     "tur": "Tamamlayıcı",
+     "ad": "Yoğurt",
+     "kalori": 64,
+     "protein": 3,
+     "karbonhidrat": 4.5,
+     "yag": 3.8
+    }
+   ],
+   "toplamKalori": 627
+  },
+  {
+   "tarih": "2026-12-30",
+   "gun": "Çarşamba",
+   "yemekler": [
+    {
+     "tur": "Ana Yemek",
+     "ad": "Antep Tava",
+     "kalori": 400,
+     "protein": 20,
+     "karbonhidrat": 10,
+     "yag": 10
+    },
+    {
+     "tur": "Yardımcı Yemek",
+     "ad": "Makarna",
+     "kalori": 355,
+     "protein": 10.7,
+     "karbonhidrat": 47.4,
+     "yag": 13.5
+    },
+    {
+     "tur": "Eşlikçi",
+     "ad": "Mercimek Çorba",
+     "kalori": 183,
+     "protein": 7.9,
+     "karbonhidrat": 22.8,
+     "yag": 6.7
+    },
+    {
+     "tur": "Tamamlayıcı",
+     "ad": "Mevsim Salata",
+     "kalori": 123,
+     "protein": 1.3,
+     "karbonhidrat": 6.3,
+     "yag": 10.3
+    }
+   ],
+   "toplamKalori": 1061
+  },
+  {
+   "tarih": "2026-12-31",
+   "gun": "Perşembe",
+   "yemekler": [
+    {
+     "tur": "Ana Yemek",
+     "ad": "Etli Nohut",
+     "kalori": 350,
+     "protein": 17.4,
+     "karbonhidrat": 38.2,
+     "yag": 14.2
+    },
+    {
+     "tur": "Yardımcı Yemek",
+     "ad": "Pirinç Pilavı",
+     "kalori": 326,
+     "protein": 4.1,
+     "karbonhidrat": 49.1,
+     "yag": 12.6
+    },
+    {
+     "tur": "Eşlikçi",
+     "ad": "Turşu",
+     "kalori": 22,
+     "protein": 1.3,
+     "karbonhidrat": 2,
+     "yag": 1
+    },
+    {
+     "tur": "Tamamlayıcı",
+     "ad": "Yoğurt",
+     "kalori": 64,
+     "protein": 3,
+     "karbonhidrat": 4.5,
+     "yag": 3.8
+    }
+   ],
+   "toplamKalori": 762
+  }
+ ]
+}

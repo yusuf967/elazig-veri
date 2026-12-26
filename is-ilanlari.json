@@ -1,0 +1,462 @@
+{
+ "guncelleme": "2026-12-26T06:47:51.303Z",
+ "durum": "guncel",
+ "plan": "A",
+ "kaynak": "İŞKUR e-Şube",
+ "kaynakUrl": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx",
+ "sonBasari": "2026-12-26T06:47:51.303Z",
+ "toplamKayit": 57,
+ "not": "İşyeri adı İŞKUR üyeliği gerektirdiği için yoktur; başvuru bağlantıdan İŞKUR üzerinden yapılır. Toplam 57 ilanın ilk 45 tanesi (en fazla 3 sayfa) alınır; tamamı için İŞKUR sayfasına bakın.",
+ "ogeler": [
+  {
+   "ilanNo": "00009927808",
+   "meslek": "Ön Muhasebeci",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2026-12-26",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009927808"
+  },
+  {
+   "ilanNo": "00009948985",
+   "meslek": "Sekreter",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2026-12-31",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009948985"
+  },
+  {
+   "ilanNo": "00009943091",
+   "meslek": "Müşteri Hizmetleri Satış ve Hizmet Yetkilisi",
+   "pozisyonSayisi": 2,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2026-12-31",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009943091"
+  },
+  {
+   "ilanNo": "00009934180",
+   "meslek": "Muhasebe Elemanı",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2026-12-31",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009934180"
+  },
+  {
+   "ilanNo": "00009929029",
+   "meslek": "Denetçi Yardımcısı",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2026-12-31",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009929029"
+  },
+  {
+   "ilanNo": "00009925696",
+   "meslek": "Elektrik Öğretmeni",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2026-12-31",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009925696"
+  },
+  {
+   "ilanNo": "00009925698",
+   "meslek": "Elektrik Teknikeri",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2026-12-31",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009925698"
+  },
+  {
+   "ilanNo": "00009923334",
+   "meslek": "Fırıncı (Pişirici (Ekmek))",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2026-12-31",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009923334"
+  },
+  {
+   "ilanNo": "00009924778",
+   "meslek": "Fizyoterapist",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-01",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009924778"
+  },
+  {
+   "ilanNo": "00009924781",
+   "meslek": "Hasta Bakıcısı",
+   "pozisyonSayisi": 2,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-01",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009924781"
+  },
+  {
+   "ilanNo": "00009925670",
+   "meslek": "Makineci (Dikiş)",
+   "pozisyonSayisi": 5,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-01",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009925670"
+  },
+  {
+   "ilanNo": "00009926716",
+   "meslek": "Büro Memuru (Genel)",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-02",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009926716"
+  },
+  {
+   "ilanNo": "00009927302",
+   "meslek": "Ambar/Depo Görevlisi",
+   "pozisyonSayisi": 2,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-02",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009927302"
+  },
+  {
+   "ilanNo": "00009927418",
+   "meslek": "Pazarlama Sorumlusu",
+   "pozisyonSayisi": 3,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-02",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009927418"
+  },
+  {
+   "ilanNo": "00009927422",
+   "meslek": "Ön Büro Görevlisi (Otel Resepsiyoncusu)",
+   "pozisyonSayisi": 2,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-02",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009927422"
+  },
+  {
+   "ilanNo": "00009927443",
+   "meslek": "Servis Elemanı (Garson)",
+   "pozisyonSayisi": 6,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-02",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009927443"
+  },
+  {
+   "ilanNo": "00009930715",
+   "meslek": "Ön Muhasebeci",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-03",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009930715"
+  },
+  {
+   "ilanNo": "00009928400",
+   "meslek": "Dijital Elektronikcihazlar Bakım Onarımcısı",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-05",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009928400"
+  },
+  {
+   "ilanNo": "00009928459",
+   "meslek": "Büro Memuru (Genel)",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-05",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009928459"
+  },
+  {
+   "ilanNo": "00009932553",
+   "meslek": "Şoför-Yük Taşıma",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-07",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009932553"
+  },
+  {
+   "ilanNo": "00009933737",
+   "meslek": "Elektrikçi (Genel)",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-08",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933737"
+  },
+  {
+   "ilanNo": "00009933922",
+   "meslek": "Mekanik Bakım Onarımcısı",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-08",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933922"
+  },
+  {
+   "ilanNo": "00009934009",
+   "meslek": "Temizlik Görevlisi",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İl Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-08",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009934009"
+  },
+  {
+   "ilanNo": "00009938797",
+   "meslek": "Gıda Mühendisi",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-09",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938797"
+  },
+  {
+   "ilanNo": "00009936275",
+   "meslek": "Ahşap Mobilya İmalatçısı",
+   "pozisyonSayisi": 5,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-09",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009936275"
+  },
+  {
+   "ilanNo": "00009937178",
+   "meslek": "Kasap",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-12",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009937178"
+  },
+  {
+   "ilanNo": "00009938147",
+   "meslek": "Diğer İplik İşçileri ve Sarıcıları",
+   "pozisyonSayisi": 2,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İl Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-13",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938147"
+  },
+  {
+   "ilanNo": "00009938451",
+   "meslek": "Mekaniker-Fabrika Bakımı",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-13",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009938451"
+  },
+  {
+   "ilanNo": "00009939508",
+   "meslek": "Emlak ve Emlak Yönetimi Meslek Elemanı/Emlak Danışmanı",
+   "pozisyonSayisi": 3,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Kısmi Zamanlı",
+   "calismaYeri": "İl Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-14",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009939508"
+  },
+  {
+   "ilanNo": "00009940027",
+   "meslek": "Büro Memuru (Genel)",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İl Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-14",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009940027"
+  },
+  {
+   "ilanNo": "00009941326",
+   "meslek": "Güvenlik Sistemleri Teknisyeni",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / KEBAN)",
+   "sonBasvuru": "2027-01-15",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009941326"
+  },
+  {
+   "ilanNo": "00009941528",
+   "meslek": "Temizlik Görevlisi",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-15",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009941528"
+  },
+  {
+   "ilanNo": "00009941659",
+   "meslek": "Ön Büro Görevlisi (Otel Resepsiyoncusu)",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-15",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009941659"
+  },
+  {
+   "ilanNo": "00009942301",
+   "meslek": "Gazaltı Kaynakçısı (Mıg-Mag Kaynakçısı)",
+   "pozisyonSayisi": 3,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-16",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009942301"
+  },
+  {
+   "ilanNo": "00009942701",
+   "meslek": "Temizlik Görevlisi",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İl Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-16",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009942701"
+  },
+  {
+   "ilanNo": "00009943643",
+   "meslek": "Satış Elemanı / Danışmanı(Oto Yedek Parça Satış Elemanı)",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-19",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009943643"
+  },
+  {
+   "ilanNo": "00009944615",
+   "meslek": "Manav",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-19",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009944615"
+  },
+  {
+   "ilanNo": "00009945172",
+   "meslek": "Kaynakçı",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-20",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009945172"
+  },
+  {
+   "ilanNo": "00009945294",
+   "meslek": "Elektrikçi (Genel)",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-20",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009945294"
+  },
+  {
+   "ilanNo": "00009945402",
+   "meslek": "Makine Mühendisi",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-20",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009945402"
+  },
+  {
+   "ilanNo": "00009948139",
+   "meslek": "Büro Yönetimi ve Yönetici Asistanı",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-22",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009948139"
+  },
+  {
+   "ilanNo": "00009948639",
+   "meslek": "Balık Temizleme İşçisi",
+   "pozisyonSayisi": 15,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / AĞIN)",
+   "sonBasvuru": "2027-01-22",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009948639"
+  },
+  {
+   "ilanNo": "00009948650",
+   "meslek": "Tatlı Su Balıklları Üreticisi",
+   "pozisyonSayisi": 10,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / AĞIN)",
+   "sonBasvuru": "2027-01-22",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009948650"
+  },
+  {
+   "ilanNo": "00009949061",
+   "meslek": "Metalurji ve Malzeme Mühendisi",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İlçe Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-23",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009949061"
+  },
+  {
+   "ilanNo": "00009949426",
+   "meslek": "Servis Aracı Şoförü",
+   "pozisyonSayisi": 1,
+   "isverenTuru": "Özel",
+   "calismaSekli": "Tam Zamanlı",
+   "calismaYeri": "İl Geneli Başvuru (ELAZIĞ / ELAZIĞ MERKEZ)",
+   "sonBasvuru": "2027-01-23",
+   "baglanti": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009949426"
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "guncelleme": "2026-12-25T20:32:56.189Z",
+ "durum": "eski",
+ "plan": "A",
+ "kaynak": "Elazığ Eczacı Odası",
+ "kaynakUrl": "https://www.elazigeczaciodasi.org.tr/nobetci-eczaneler/elazig",
+ "sonBasari": "2026-12-25T20:32:56.189Z",
+ "not": "Hafta içi 18:00 - ertesi gün 08:30; Cumartesi 13:00 - Pazar 08:30; Pazar 08:30 - Pazartesi 08:30 (oda sayfasındaki açıklama). Listede olmayan ilçeler için oda sayfasına bakın.",
+ "nobetGunu": "2026-12-25",
+ "sonDeneme": "2026-12-26T01:05:19.524Z",
+ "ogeler": [
+  {
+   "ilce": "MERKEZ",
+   "ad": "DEMIR ECZANESİ",
+   "adres": "ÖZEL MEDİLİNE HASTANESİ KARŞISI RIZAİYE MAH.YUNUS EMRE BLV.NO:134/5-6",
+   "telefon": "04242474848",
+   "lat": 38.683597,
+   "lon": 39.225669
+  },
+  {
+   "ilce": "MERKEZ",
+   "ad": "BIHTER ECZANESİ",
+   "adres": "ŞEHİT İLHANLAR CADDESİ ESKİ VEREM SAVAŞ ALTI - İHSANİNE CAMİİ KARŞISI-GÖKTAYOĞLU İŞ MERKEZİ ALTI IZZETPASA MAH. ŞEHİT İLHANLAR CAD. NO:16/C",
+   "telefon": "05548468688",
+   "lat": 38.676777,
+   "lon": 39.221596
+  },
+  {
+   "ilce": "MERKEZ",
+   "ad": "ATAGÜN ECZANESİ",
+   "adres": "FIRAT ÜNİVERSİTE HASTANESİ POLİKLİNİK KARŞISI Üniversite Mah.Yahya Kemal Cad. No:44/C",
+   "telefon": "04245020234",
+   "lat": 38.680017,
+   "lon": 39.207339
+  },
+  {
+   "ilce": "MERKEZ",
+   "ad": "BINNUR ECZANESİ",
+   "adres": "SÜRSÜRÜ MAH. SOMUNCU BABA SOK. NO:2/E",
+   "telefon": "04242477676",
+   "lat": 38.667532,
+   "lon": 39.183954
+  },
+  {
+   "ilce": "BASKİL",
+   "ad": "BASKİL ECZANESİ",
+   "adres": "PTT KATŞISI ZİRAAT BANKASI YANI CANBEYLER MAH. ELAZIĞ CAD. NO:21/A",
+   "telefon": "04245112233",
+   "lat": 38.567489,
+   "lon": 38.823188
+  },
+  {
+   "ilce": "KARAKOÇAN",
+   "ad": "SAĞLIK ECZANESİ",
+   "adres": "KIRKPINAR MAH.HASTANE CAD.NO:12",
+   "telefon": "04247112525",
+   "lat": 38.946633,
+   "lon": 40.048619
+  },
+  {
+   "ilce": "KEBAN",
+   "ad": "TAŞKIN ECZANESİ",
+   "adres": "DEĞİRMENBAŞI MAH.GENERAL POLAT HAŞİMOV CAD. NO:10",
+   "telefon": "04245712525",
+   "lat": 38.793133,
+   "lon": 38.74563
+  },
+  {
+   "ilce": "KOVANCILAR",
+   "ad": "DERMAN ECZANESİ",
+   "adres": "ÇARŞIBAŞI MAH İLHAMİ ERTEM CAD. NO:14",
+   "telefon": "04246115002",
+   "lat": 38.718788,
+   "lon": 39.865831
+  },
+  {
+   "ilce": "PALU",
+   "ad": "EYLÜL ECZANESİ",
+   "adres": "NUMUNE MAH.15 TEMMUZ DİRİLİŞ CAD. NO:20/1",
+   "telefon": "04246512569",
+   "lat": 38.693205,
+   "lon": 39.927578
+  }
+ ]
+}
