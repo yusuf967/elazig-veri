@@ -1,0 +1,205 @@
+{
+ "guncelleme": "2027-01-02T07:16:26.113Z",
+ "durum": "guncel",
+ "plan": "A",
+ "kaynak": "Fırat Üniversitesi SKS (Yemek Menüsü)",
+ "kaynakUrl": "https://unievi.firat.edu.tr/tr",
+ "sonBasari": "2027-01-02T07:16:26.113Z",
+ "ogeler": [
+  {
+   "tarih": "2027-01-04",
+   "gun": "Pazartesi",
+   "yemekler": [
+    {
+     "tur": "Ana Yemek",
+     "ad": "Etli Kuru Fasulye",
+     "kalori": 336,
+     "protein": 19.1,
+     "karbonhidrat": 27.8,
+     "yag": 16.5
+    },
+    {
+     "tur": "Yardımcı Yemek",
+     "ad": "Tel Şehriyeli Pirinç Pilavı",
+     "kalori": 326,
+     "protein": 4.1,
+     "karbonhidrat": 49.1,
+     "yag": 12.6
+    },
+    {
+     "tur": "Eşlikçi",
+     "ad": "Turşu",
+     "kalori": 22,
+     "protein": 1.3,
+     "karbonhidrat": 2,
+     "yag": 1
+    },
+    {
+     "tur": "Tamamlayıcı",
+     "ad": "Yoğurt",
+     "kalori": 64,
+     "protein": 3,
+     "karbonhidrat": 4.5,
+     "yag": 3.8
+    }
+   ],
+   "toplamKalori": 748
+  },
+  {
+   "tarih": "2027-01-05",
+   "gun": "Salı",
+   "yemekler": [
+    {
+     "tur": "Ana Yemek",
+     "ad": "Hamburger Köfte",
+     "kalori": 309,
+     "protein": 15.4,
+     "karbonhidrat": 15.5,
+     "yag": 20.6
+    },
+    {
+     "tur": "Yardımcı Yemek",
+     "ad": "Makarna",
+     "kalori": 355,
+     "protein": 10.7,
+     "karbonhidrat": 47.4,
+     "yag": 13.5
+    },
+    {
+     "tur": "Eşlikçi",
+     "ad": "Terbiyeli Havuç Çorba",
+     "kalori": 183,
+     "protein": 7.9,
+     "karbonhidrat": 22.8,
+     "yag": 6.7
+    },
+    {
+     "tur": "Tamamlayıcı",
+     "ad": "Tulumba Tatlısı",
+     "kalori": 430,
+     "protein": 6.5,
+     "karbonhidrat": 70.2,
+     "yag": 13.7
+    }
+   ],
+   "toplamKalori": 1277
+  },
+  {
+   "tarih": "2027-01-06",
+   "gun": "Çarşamba",
+   "yemekler": [
+    {
+     "tur": "Ana Yemek",
+     "ad": "Tavuk Kavurma",
+     "kalori": 385,
+     "protein": 35,
+     "karbonhidrat": 16.3,
+     "yag": 20
+    },
+    {
+     "tur": "Yardımcı Yemek",
+     "ad": "Bulgur Pilavı",
+     "kalori": 291,
+     "protein": 6.5,
+     "karbonhidrat": 37.2,
+     "yag": 12.9
+    },
+    {
+     "tur": "Eşlikçi",
+     "ad": "Mercimek Çorba",
+     "kalori": 183,
+     "protein": 7.9,
+     "karbonhidrat": 22.8,
+     "yag": 6.7
+    },
+    {
+     "tur": "Tamamlayıcı",
+     "ad": "Havuç Tarator",
+     "kalori": 64,
+     "protein": 3,
+     "karbonhidrat": 4.5,
+     "yag": 3.8
+    }
+   ],
+   "toplamKalori": 923
+  },
+  {
+   "tarih": "2027-01-07",
+   "gun": "Perşembe",
+   "yemekler": [
+    {
+     "tur": "Ana Yemek",
+     "ad": "Etli Taze Fasulye",
+     "kalori": 222,
+     "protein": 11.1,
+     "karbonhidrat": 17.9,
+     "yag": 11.8
+    },
+    {
+     "tur": "Yardımcı Yemek",
+     "ad": "Garnitürlü Pirinç Pilavı",
+     "kalori": 326,
+     "protein": 4.1,
+     "karbonhidrat": 49.1,
+     "yag": 12.6
+    },
+    {
+     "tur": "Eşlikçi",
+     "ad": "Tarhana Çorba",
+     "kalori": 183,
+     "protein": 7.9,
+     "karbonhidrat": 22.8,
+     "yag": 6.7
+    },
+    {
+     "tur": "Tamamlayıcı",
+     "ad": "Yoğurt",
+     "kalori": 64,
+     "protein": 3,
+     "karbonhidrat": 4.5,
+     "yag": 3.8
+    }
+   ],
+   "toplamKalori": 795
+  },
+  {
+   "tarih": "2027-01-08",
+   "gun": "Cuma",
+   "yemekler": [
+    {
+     "tur": "Ana Yemek",
+     "ad": "Tas Kebap",
+     "kalori": 237,
+     "protein": 17.6,
+     "karbonhidrat": 4.3,
+     "yag": 16.6
+    },
+    {
+     "tur": "Yardımcı Yemek",
+     "ad": "Arpa Şehriyeli Bulgur Pilavı",
+     "kalori": 291,
+     "protein": 6.5,
+     "karbonhidrat": 37.2,
+     "yag": 12.9
+    },
+    {
+     "tur": "Eşlikçi",
+     "ad": "Ezogelin Çorba",
+     "kalori": 115,
+     "protein": 1.8,
+     "karbonhidrat": 12.8,
+     "yag": 6.3
+    },
+    {
+     "tur": "Tamamlayıcı",
+     "ad": "Tahin Helva",
+     "kalori": 212,
+     "protein": 3.4,
+     "karbonhidrat": 17,
+     "yag": 14.5
+    }
+   ],
+   "toplamKalori": 855
+  }
+ ]
+}

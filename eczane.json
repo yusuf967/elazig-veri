@@ -1,0 +1,76 @@
+{
+ "guncelleme": "2027-01-02T01:56:12.028Z",
+ "durum": "guncel",
+ "plan": "A",
+ "kaynak": "Elazığ Eczacı Odası",
+ "kaynakUrl": "https://www.elazigeczaciodasi.org.tr/nobetci-eczaneler/elazig",
+ "sonBasari": "2027-01-02T01:56:12.028Z",
+ "not": "Hafta içi 18:00 - ertesi gün 08:30; Cumartesi 13:00 - Pazar 08:30; Pazar 08:30 - Pazartesi 08:30 (oda sayfasındaki açıklama). Listede olmayan ilçeler için oda sayfasına bakın.",
+ "nobetGunu": "2027-01-02",
+ "ogeler": [
+  {
+   "ilce": "MERKEZ",
+   "ad": "OKUBAY ECZANESİ",
+   "adres": "ŞEHİR HASTANESİ AĞIZ DİŞ ÇIKIŞI ULUKENT MAH.17200. SOK.NO:3BA (ŞEHİR HASTANESİ AĞIZ DİŞ ÇIKIŞI)",
+   "telefon": "04242368383",
+   "lat": 38.68958,
+   "lon": 39.268378
+  },
+  {
+   "ilce": "MERKEZ",
+   "ad": "DUYGU ECZANESİ",
+   "adres": "VALİFAHRİBEY BOSCH BAYİİ ARA SOKAĞI NAİLBEY MAH.AKIN SOK.NO:16/A",
+   "telefon": "04242130101",
+   "lat": 38.673867,
+   "lon": 39.219323
+  },
+  {
+   "ilce": "MERKEZ",
+   "ad": "ELIF ECZANESİ",
+   "adres": "FIRAT ÜNİVERSİTESİ HASTANESİ 100 METRE ALTI (KAVŞAKTAN 100 METRE AŞAĞIDA ) ÜNIVERSITE MAH. YAHYA KEMAL CAD. NO:34/B",
+   "telefon": "04242382058",
+   "lat": 38.678723,
+   "lon": 39.207495
+  },
+  {
+   "ilce": "MERKEZ",
+   "ad": "ABDULLAHPASA ECZANESİ",
+   "adres": "ABDULLAHPASA MAH. SARAY BOSNA CAD NO:6/E",
+   "telefon": "04242471777",
+   "lat": 38.66186,
+   "lon": 39.157107
+  },
+  {
+   "ilce": "BASKİL",
+   "ad": "BASKİL ŞAFAK ECZANESİ",
+   "adres": "Canbeyler Mah.Hastane Cad.no:56/2",
+   "telefon": "04245112513",
+   "lat": 38.571645,
+   "lon": 38.823397
+  },
+  {
+   "ilce": "KARAKOÇAN",
+   "ad": "SARA ECZANESİ",
+   "adres": "YENİ MAH. KALECİK CAD.NO:9/E",
+   "telefon": "04247115005",
+   "lat": 38.955383,
+   "lon": 40.039575
+  },
+  {
+   "ilce": "KOVANCILAR",
+   "ad": "AKPINAR ECZANESİ",
+   "adres": "ÇARŞIBAŞI MAH.AZİZ YILDIRIM CAD. NO:14",
+   "telefon": "04246116054",
+   "lat": 38.71927,
+   "lon": 39.864431
+  },
+  {
+   "ilce": "PALU",
+   "ad": "PALU ECZANESİ",
+   "adres": "NUMUNE MAH.CUMHURİYET BLV.NO:16",
+   "telefon": "04246512040",
+   "lat": 38.693169,
+   "lon": 39.927802
+  }
+ ]
+}
